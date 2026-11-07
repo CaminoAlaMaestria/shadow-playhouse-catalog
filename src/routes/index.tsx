@@ -59,7 +59,7 @@ function Index() {
           {published.map((app) => (
             <article key={app.slug} className="flex flex-col rounded-3xl border border-border bg-card p-6 transition hover:border-accent">
               <div className="flex items-center gap-4">
-                <img src={app.icon} alt={app.name} loading="lazy" className="h-16 w-16 rounded-2xl" />
+                <img src={app.icon ?? ""} alt={app.name} loading="lazy" className="h-16 w-16 rounded-2xl" />
                 <div>
                   <h3 className="font-display text-lg font-bold leading-tight">{app.name}</h3>
                   <span className="text-xs uppercase tracking-widest text-accent">{app.category}</span>
