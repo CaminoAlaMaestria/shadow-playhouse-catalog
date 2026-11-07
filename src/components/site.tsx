@@ -84,7 +84,7 @@ export function PlayButton({ href }: { href: string }) {
   return (
     <a href={href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 rounded-xl border border-border bg-foreground px-5 py-2.5 text-background transition hover:opacity-90">
       <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden><path fill="currentColor" d="M3.6 1.8 13.5 12l-9.9 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11 11.3 2.6 2.7-11.5 6.6 8.9-9.3Zm3.9-3.8 2.9 1.7c.8.5.8 1.6 0 2l-2.9 1.7-2.9-3 2.9-2.4ZM5.7 1.6l11.5 6.6-2.6 2.7-8.9-9.3Z"/></svg>
-      <span className="text-left leading-tight"><span className="block text-[10px] uppercase">Descargar en</span><span className="block font-display font-semibold">Google Play</span></span>
+      <span className="text-left leading-tight"><span className="block text-[10px] uppercase">Ver en</span><span className="block font-display font-semibold">Google Play</span></span>
     </a>
   );
 }
@@ -107,5 +107,18 @@ export function LegalPage({ title, children }: { title: string; children: ReactN
         {children}
       </article>
     </PageShell>
+  );
+}
+
+export function IconPhone({ icon, name, className = "" }: { icon: string; name: string; className?: string }) {
+  return (
+    <div className={`relative rounded-[2.2rem] border-[6px] border-secondary bg-secondary p-1 shadow-glow ${className}`}>
+      <div className="grid aspect-[1/2] w-full place-items-center rounded-[1.7rem] bg-hero bg-background">
+        <div className="text-center">
+          <img src={icon} alt={name} loading="lazy" className="mx-auto w-1/2 min-w-16 rounded-2xl shadow-glow" />
+          <p className="mt-4 px-3 font-display text-sm font-semibold">{name}</p>
+        </div>
+      </div>
+    </div>
   );
 }

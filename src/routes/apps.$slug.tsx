@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, Lock, PlayCircle } from "lucide-react";
 import { getApp, CONTACT_EMAIL } from "@/lib/apps";
-import { PageShell, Phone, PlayButton } from "@/components/site";
+import { IconPhone, PageShell, Phone, PlayButton } from "@/components/site";
 
 export const Route = createFileRoute("/apps/$slug")({
   loader: ({ params }) => {
@@ -42,14 +42,14 @@ function AppDetail() {
                 <span className="text-xs uppercase tracking-widest text-accent">{app.category}</span>
                 {app.status === "soon" && <span className="rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">Próximamente</span>}
               </div>
-              <h1 className="font-display text-4xl font-bold md:text-5xl">{app.name}</h1>
+              <div className="flex items-center gap-4">{app.icon && <img src={app.icon} alt="" className="h-16 w-16 rounded-2xl" />}<h1 className="font-display text-4xl font-bold md:text-5xl">{app.name}</h1></div>
               <p className="text-lg text-muted-foreground">{app.tagline}</p>
               <p className="max-w-2xl text-muted-foreground">{app.description}</p>
               {app.playUrl ? <PlayButton href={app.playUrl} /> : (
                 <p className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-3 text-sm text-muted-foreground"><Lock className="h-4 w-4 text-accent" />En desarrollo — disponible próximamente en Google Play.</p>
               )}
             </div>
-            <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-56" />
+            {app.screenshots[0] ? <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-56" /> : <IconPhone icon={app.icon!} name={app.name} className="mx-auto w-56" />}
           </div>
         </div>
       </section>
@@ -59,6 +59,7 @@ function AppDetail() {
           <h2 className="font-display text-2xl font-bold">Galería</h2>
           <div className="mt-6 flex gap-6 overflow-x-auto pb-4">
             {app.screenshots.map((s, i) => <Phone key={i} src={s} alt={`${app.name} captura ${i + 1}`} className="w-48 shrink-0" />)}
+            {app.screenshots.length === 0 && app.icon && <><IconPhone icon={app.icon} name={app.name} className="w-48 shrink-0" /><p className="self-center text-sm text-muted-foreground">Más capturas en la ficha de Google Play.</p></>}
           </div>
         </div>
 
