@@ -1,23 +1,88 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight, Sparkles } from "lucide-react";
+import { APPS } from "@/lib/apps";
+import { PageShell, Phone, PlayButton } from "@/components/site";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Shadow Codes — Estudio de apps y videojuegos Android" },
+      { name: "description", content: "Shadow Codes: estudio independiente de desarrollo de aplicaciones y videojuegos móviles para Android. Descubre nuestras apps en Google Play." },
+      { property: "og:title", content: "Shadow Codes — Apps y videojuegos Android" },
+      { property: "og:description", content: "Estudio independiente de apps y juegos móviles. Catálogo, próximos lanzamientos y soporte." },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
+  const published = APPS.filter((a) => a.status === "published");
+  const soon = APPS.filter((a) => a.status === "soon");
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <PageShell>
+      <section className="relative overflow-hidden">
+        <div className="pointer-events-none absolute inset-0 bg-hero" />
+        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-[1.2fr_1fr] md:py-28">
+          <div className="space-y-6">
+            <span className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-xs text-accent"><Sparkles className="h-3.5 w-3.5" /> Estudio indie · Android</span>
+            <h1 className="font-display text-4xl font-bold leading-tight md:text-6xl">
+              Creamos apps y videojuegos <span className="text-gradient">que se sienten bien.</span>
+            </h1>
+            <p className="max-w-xl text-lg text-muted-foreground">
+              Shadow Codes es un estudio independiente de desarrollo de aplicaciones y videojuegos móviles para Android: utilidades oficiales, puzzles tácticos y arcades con alma de ajedrez.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <a href="#apps" className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 font-semibold text-primary-foreground shadow-glow hover:opacity-90">Ver catálogo en Google Play <ArrowRight className="h-4 w-4" /></a>
+              <a href="#proximamente" className="inline-flex items-center rounded-xl border border-border px-5 py-3 hover:border-accent">Próximos lanzamientos</a>
+            </div>
+          </div>
+          <div className="relative mx-auto flex w-full max-w-sm justify-center">
+            <Phone src={APPS[1].screenshots[0]} alt="Knight's Leap" className="w-40 -rotate-6 translate-y-6 opacity-80 md:w-44" />
+            <Phone src={APPS[0].screenshots[0]} alt="Interclubs FACV" className="z-10 -mx-8 w-48 md:w-52" />
+            <Phone src={APPS[3].screenshots[0]} alt="Dama Rush" className="w-40 rotate-6 translate-y-6 opacity-80 md:w-44" />
+          </div>
+        </div>
+      </section>
+
+      <section id="apps" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-20">
+        <h2 className="font-display text-3xl font-bold md:text-4xl">Publicadas en Google Play</h2>
+        <p className="mt-2 text-muted-foreground">Disponibles hoy para descargar.</p>
+        <div className="mt-10 space-y-8">
+          {published.map((app) => (
+            <article key={app.slug} className="grid items-center gap-10 rounded-3xl border border-border bg-card p-8 md:grid-cols-[auto_1fr] md:p-12">
+              <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-52" />
+              <div className="space-y-5">
+                <span className="text-xs uppercase tracking-widest text-accent">{app.category}</span>
+                <h3 className="font-display text-3xl font-bold">{app.name}</h3>
+                <p className="text-muted-foreground">{app.description}</p>
+                <ul className="grid gap-2 sm:grid-cols-2">
+                  {app.features.map((f) => <li key={f} className="flex gap-2 text-sm"><span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />{f}</li>)}
+                </ul>
+                <div className="flex flex-wrap items-center gap-4 pt-2">
+                  {app.playUrl && <PlayButton href={app.playUrl} />}
+                  <Link to="/apps/$slug" params={{ slug: app.slug }} className="text-sm text-accent hover:underline">Ver detalles →</Link>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="proximamente" className="mx-auto max-w-6xl scroll-mt-20 px-5 pb-24">
+        <h2 className="font-display text-3xl font-bold md:text-4xl">Próximos lanzamientos</h2>
+        <p className="mt-2 text-muted-foreground">En desarrollo. Llegarán pronto a Google Play.</p>
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {soon.map((app) => (
+            <Link key={app.slug} to="/apps/$slug" params={{ slug: app.slug }} className="group relative overflow-hidden rounded-3xl border border-border bg-card p-6 transition hover:border-accent">
+              <span className="absolute right-4 top-4 z-10 rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">Próximamente</span>
+              <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-40 transition group-hover:-translate-y-1" />
+              <span className="mt-6 block text-xs uppercase tracking-widest text-accent">{app.category}</span>
+              <h3 className="mt-1 font-display text-xl font-bold">{app.name}</h3>
+              <p className="mt-2 text-sm text-muted-foreground">{app.tagline}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+    </PageShell>
   );
 }
