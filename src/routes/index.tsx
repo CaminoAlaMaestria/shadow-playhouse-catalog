@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useState } from "react";
 import { ArrowRight, Sparkles } from "lucide-react";
-import { APPS } from "@/lib/apps";
+import { APPS, FILTERS, PUBLISHER_URL, getApp, type Filter } from "@/lib/apps";
 import { PageShell, Phone, PlayButton } from "@/components/site";
 
 export const Route = createFileRoute("/")({
@@ -16,7 +17,8 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const published = APPS.filter((a) => a.status === "published");
+  const [filter, setFilter] = useState<Filter>("Todas");
+  const published = APPS.filter((a) => a.status === "published" && (filter === "Todas" || a.group === filter));
   const soon = APPS.filter((a) => a.status === "soon");
   return (
     <PageShell>
@@ -37,9 +39,9 @@ function Index() {
             </div>
           </div>
           <div className="relative mx-auto flex w-full max-w-sm justify-center">
-            <Phone src={APPS[1].screenshots[0]} alt="Knight's Leap" className="w-40 -rotate-6 translate-y-6 opacity-80 md:w-44" />
-            <Phone src={APPS[0].screenshots[0]} alt="Interclubs FACV" className="z-10 -mx-8 w-48 md:w-52" />
-            <Phone src={APPS[3].screenshots[0]} alt="Dama Rush" className="w-40 rotate-6 translate-y-6 opacity-80 md:w-44" />
+            <Phone src={getApp("knights-leap")!.screenshots[0]} alt="Knight's Leap" className="w-40 -rotate-6 translate-y-6 opacity-80 md:w-44" />
+            <Phone src={getApp("interclubs-facv")!.screenshots[0]} alt="Interclubs FACV" className="z-10 -mx-8 w-48 md:w-52" />
+            <Phone src={getApp("dama-rush")!.screenshots[0]} alt="Dama Rush" className="w-40 rotate-6 translate-y-6 opacity-80 md:w-44" />
           </div>
         </div>
       </section>
@@ -47,21 +49,26 @@ function Index() {
       <section id="apps" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-20">
         <h2 className="font-display text-3xl font-bold md:text-4xl">Publicadas en Google Play</h2>
         <p className="mt-2 text-muted-foreground">Disponibles hoy para descargar.</p>
-        <div className="mt-10 space-y-8">
+        <div className="mt-6 flex flex-wrap gap-2">
+          {FILTERS.map((f) => (
+            <button key={f} onClick={() => setFilter(f)} className={`rounded-full border px-4 py-1.5 text-sm transition ${filter === f ? "border-accent bg-accent text-accent-foreground" : "border-border text-muted-foreground hover:border-accent"}`}>{f}</button>
+          ))}
+          <a href={PUBLISHER_URL} target="_blank" rel="noreferrer" className="ml-auto text-sm text-accent hover:underline">Ver todo en Google Play →</a>
+        </div>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {published.map((app) => (
-            <article key={app.slug} className="grid items-center gap-10 rounded-3xl border border-border bg-card p-8 md:grid-cols-[auto_1fr] md:p-12">
-              <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-52" />
-              <div className="space-y-5">
-                <span className="text-xs uppercase tracking-widest text-accent">{app.category}</span>
-                <h3 className="font-display text-3xl font-bold">{app.name}</h3>
-                <p className="text-muted-foreground">{app.description}</p>
-                <ul className="grid gap-2 sm:grid-cols-2">
-                  {app.features.map((f) => <li key={f} className="flex gap-2 text-sm"><span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />{f}</li>)}
-                </ul>
-                <div className="flex flex-wrap items-center gap-4 pt-2">
-                  {app.playUrl && <PlayButton href={app.playUrl} />}
-                  <Link to="/apps/$slug" params={{ slug: app.slug }} className="text-sm text-accent hover:underline">Ver detalles →</Link>
+            <article key={app.slug} className="flex flex-col rounded-3xl border border-border bg-card p-6 transition hover:border-accent">
+              <div className="flex items-center gap-4">
+                <img src={app.icon} alt={app.name} loading="lazy" className="h-16 w-16 rounded-2xl" />
+                <div>
+                  <h3 className="font-display text-lg font-bold leading-tight">{app.name}</h3>
+                  <span className="text-xs uppercase tracking-widest text-accent">{app.category}</span>
                 </div>
+              </div>
+              <p className="mt-4 flex-1 text-sm text-muted-foreground">{app.tagline}</p>
+              <div className="mt-5 flex items-center justify-between gap-3">
+                {app.playUrl && <PlayButton href={app.playUrl} />}
+                <Link to="/apps/$slug" params={{ slug: app.slug }} className="text-sm text-accent hover:underline">Detalles →</Link>
               </div>
             </article>
           ))}
