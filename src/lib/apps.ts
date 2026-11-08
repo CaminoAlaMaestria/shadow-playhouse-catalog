@@ -1,7 +1,11 @@
 import interclubs from "@/assets/interclubs.jpg";
-import knights from "@/assets/knights-leap.jpg";
-import ajedrez from "@/assets/ajedrez-alt.jpg";
-import dama from "@/assets/dama-rush.jpg";
+import krCover from "@/assets/knight-rush-cover.jpg.asset.json";
+import krPlay from "@/assets/knight-rush-gameplay.png.asset.json";
+import krIcon from "@/assets/knight-rush-icon.jpg.asset.json";
+import aaBoard from "@/assets/ajedrez-alternativo-tablero.png.asset.json";
+import drCover from "@/assets/dama-rush-cover.png.asset.json";
+import drHome from "@/assets/dama-rush-home.png.asset.json";
+import drPlay from "@/assets/dama-rush-gameplay.png.asset.json";
 import iManager from "@/assets/icons/interclubs-manager-26.png.asset.json";
 import iFacv from "@/assets/icons/interclubs-facv.png.asset.json";
 import iRook from "@/assets/icons/rook-rush.png.asset.json";
@@ -38,6 +42,8 @@ export type AppInfo = {
   requirements: string[];
   icon?: string;
   screenshots: string[];
+  /** Wide cover artwork shown on cards */
+  cover?: string;
   playUrl?: string;
   /** YouTube embed URL or MP4 URL. Empty = placeholder shown. */
   video?: string;
@@ -147,28 +153,31 @@ export const APPS: AppInfo[] = [
     features: ["Álbumes coleccionables", "Cromos con QR", "Intercambio", "Diseño premium"],
   }),
   {
-    slug: "knights-leap", name: "Knight's Leap", category: "Puzzle · Arcade", group: "Juegos", status: "soon",
-    tagline: "Arcade táctico: domina el salto del caballo.",
-    description: "Un puzzle arcade en el que guías al caballo con su salto en L para alcanzar objetivos, esquivar piezas y superar niveles tácticos.",
+    slug: "knights-leap", name: "Knight Rush", category: "Puzzle · Arcade", group: "Juegos", status: "soon",
+    tagline: "Salta. Resuelve. Escapa. Repite.",
+    description: "Un puzzle arcade en el que guías al caballo con su salto en L por mundos llenos de trampas: el suelo es lava, salta de mueble en mueble y recoge las gemas.",
     features: ["Dificultad progresiva", "Movimiento real del caballo", "Puntuaciones y récords", "Estética neón"],
     requirements: ["Android 7.0 o superior", "Juego sin conexión"],
-    screenshots: [knights],
+    icon: krIcon.url,
+    cover: krCover.url,
+    screenshots: [krPlay.url],
   },
   {
     slug: "ajedrez-alternativo", name: "Ajedrez Alternativo", category: "Estrategia · Tablero", group: "Juegos", status: "soon",
     tagline: "Variantes y nuevas formas de jugar al ajedrez.",
     description: "Redescubre el ajedrez con tableros, reglas y modos alternativos para mentes estratégicas.",
-    features: ["Múltiples variantes", "Tableros alternativos", "Contra IA y local", "Tutoriales por variante"],
     requirements: ["Android 7.0 o superior"],
-    screenshots: [ajedrez],
+    features: ["Come-come: pierde todas tus piezas para ganar", "Correlativo: encadena jugadas", "Azar: los dados deciden", "Renacer: cada pieza tiene otra oportunidad"],
+    screenshots: [aaBoard.url],
   },
   {
-    slug: "dama-rush", name: "Queen's Gambit Arcade", category: "Arcade · Supervivencia", group: "Juegos", status: "soon",
-    tagline: "Dama Rush: supervivencia arcade sobre el tablero.",
-    description: "Controla a la dama y sobrevive a oleadas de piezas enemigas con combos, poderes y desafíos contrarreloj.",
-    features: ["Oleadas crecientes", "Combos y poderes", "Contrarreloj", "Clasificaciones"],
+    slug: "dama-rush", name: "Dama Rush", category: "Arcade · Ajedrez", group: "Juegos", status: "soon",
+    tagline: "Arcade de la Dama de ajedrez. Piensa, desliza, conquista.",
+    description: "Domina la pieza más poderosa del tablero: filas, columnas y diagonales sin límite, capturas en combo, dobles amenazas, clavadas y defensa por oleadas.",
+    features: ["Niveles arcade", "Colecciona joyas", "Desbloquea mundos", "Lecciones de movimiento de la dama"],
     requirements: ["Android 8.0 o superior"],
-    screenshots: [dama],
+    cover: drCover.url,
+    screenshots: [drHome.url, drPlay.url],
   },
 ];
 

@@ -49,7 +49,7 @@ function AppDetail() {
                 <p className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-3 text-sm text-muted-foreground"><Lock className="h-4 w-4 text-accent" />En desarrollo — disponible próximamente en Google Play.</p>
               )}
             </div>
-            {app.screenshots[0] ? <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-56" /> : <IconPhone icon={app.icon!} name={app.name} className="mx-auto w-56" />}
+            {app.cover ? <img src={app.cover} alt={app.name} className="w-full rounded-3xl border border-border object-cover shadow-glow" /> : app.screenshots[0] ? <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-56" /> : <IconPhone icon={app.icon!} name={app.name} className="mx-auto w-56" />}
           </div>
         </div>
       </section>

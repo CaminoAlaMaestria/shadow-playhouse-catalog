@@ -39,9 +39,9 @@ function Index() {
             </div>
           </div>
           <div className="relative mx-auto flex w-full max-w-sm justify-center">
-            <Phone src={getApp("knights-leap")!.screenshots[0]!} alt="Knight's Leap" className="w-40 -rotate-6 translate-y-6 opacity-80 md:w-44" />
-            <Phone src={getApp("interclubs-facv")!.screenshots[0]!} alt="Interclubs FACV" className="z-10 -mx-8 w-48 md:w-52" />
-            <Phone src={getApp("dama-rush")!.screenshots[0]!} alt="Dama Rush" className="w-40 rotate-6 translate-y-6 opacity-80 md:w-44" />
+            <Phone src={getApp("knights-leap")!.screenshots[0]!} alt="Knight Rush" className="w-40 -rotate-6 translate-y-6 opacity-80 md:w-44" />
+            <Phone src={getApp("ajedrez-alternativo")!.screenshots[0]!} alt="Ajedrez Alternativo" className="z-10 -mx-8 w-48 md:w-52" />
+            <Phone src={getApp("dama-rush")!.screenshots[1]!} alt="Dama Rush" className="w-40 rotate-6 translate-y-6 opacity-80 md:w-44" />
           </div>
         </div>
       </section>
@@ -82,7 +82,11 @@ function Index() {
           {soon.map((app) => (
             <Link key={app.slug} to="/apps/$slug" params={{ slug: app.slug }} className="group relative overflow-hidden rounded-3xl border border-border bg-card p-6 transition hover:border-accent">
               <span className="absolute right-4 top-4 z-10 rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">Próximamente</span>
-              <Phone src={app.screenshots[0]!} alt={app.name} className="mx-auto w-40 transition group-hover:-translate-y-1" />
+              {app.cover ? (
+                <img src={app.cover} alt={app.name} loading="lazy" className="aspect-[2/1] w-full rounded-2xl object-cover transition group-hover:-translate-y-1" />
+              ) : (
+                <Phone src={app.screenshots[0]!} alt={app.name} className="mx-auto w-40 transition group-hover:-translate-y-1" />
+              )}
               <span className="mt-6 block text-xs uppercase tracking-widest text-accent">{app.category}</span>
               <h3 className="mt-1 font-display text-xl font-bold">{app.name}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{app.tagline}</p>
