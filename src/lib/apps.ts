@@ -166,7 +166,6 @@ export const APPS: AppInfo[] = [
     slug: "ajedrez-alternativo", name: "Ajedrez Alternativo", category: "Estrategia · Tablero", group: "Juegos", status: "soon",
     tagline: "Variantes y nuevas formas de jugar al ajedrez.",
     description: "Redescubre el ajedrez con tableros, reglas y modos alternativos para mentes estratégicas.",
-    features: ["Múltiples variantes", "Tableros alternativos", "Contra IA y local", "Tutoriales por variante"],
     requirements: ["Android 7.0 o superior"],
     features: ["Come-come: pierde todas tus piezas para ganar", "Correlativo: encadena jugadas", "Azar: los dados deciden", "Renacer: cada pieza tiene otra oportunidad"],
     screenshots: [aaBoard.url],
