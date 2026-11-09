@@ -1,0 +1,648 @@
+{
+ "torneo-masnou": [
+  [
+   "p",
+   "Última actualización: 13 de octubre de 2026"
+  ],
+  [
+   "p",
+   "Torneo Masnou (\"la app\") permite organizar torneos de ajedrez. Esta política explica qué datos tratamos."
+  ],
+  [
+   "h",
+   "Datos que recogemos"
+  ],
+  [
+   "li",
+   "Cuenta: correo electrónico y nombre al registrarte (email o Google)."
+  ],
+  [
+   "li",
+   "Datos de torneo introducidos por el organizador: nombres de jugadores, club, federación, año de nacimiento, ELO, resultados y fotos opcionales."
+  ],
+  [
+   "li",
+   "Cámara: solo para escanear códigos QR y tomar fotos de jugadores; las imágenes del escáner no se guardan."
+  ],
+  [
+   "li",
+   "Datos técnicos mínimos (contador de visitas anónimo del directo)."
+  ],
+  [
+   "h",
+   "Uso de los datos"
+  ],
+  [
+   "p",
+   "Solo para gestionar torneos, mostrar clasificaciones y permitir el acceso a tu cuenta. No vendemos ni cedemos datos a terceros."
+  ],
+  [
+   "h",
+   "Publicidad"
+  ],
+  [
+   "p",
+   "La versión gratuita puede mostrar anuncios de terceros (Google AdSense), que pueden usar cookies según sus propias políticas. La versión Premium no muestra anuncios."
+  ],
+  [
+   "h",
+   "Almacenamiento y seguridad"
+  ],
+  [
+   "p",
+   "Los datos se guardan en servidores seguros con acceso restringido por cuenta. Las fotos de jugadores solo son accesibles mediante enlaces privados."
+  ],
+  [
+   "h",
+   "Tus derechos"
+  ],
+  [
+   "p",
+   "Puedes solicitar acceso, corrección o eliminación de tus datos y de tu cuenta escribiendo a purificacionrafa@hotmail.com."
+  ],
+  [
+   "h",
+   "Menores"
+  ],
+  [
+   "p",
+   "Los datos de jugadores menores los introduce el organizador del torneo, que es responsable de contar con el consentimiento correspondiente."
+  ]
+ ],
+ "pgn-scribe": [
+  [
+   "p",
+   "Última actualización: 20 de octubre de 2026"
+  ],
+  [
+   "h",
+   "1. Datos que guardamos"
+  ],
+  [
+   "p",
+   "PGN Scribe no requiere cuenta. Tus partidas, bases PGN, libros, perfiles de caligrafía, ajustes y progreso del Duelo de leyendas se guardan únicamente en tu dispositivo (almacenamiento local del navegador). No los recibimos ni los vendemos."
+  ],
+  [
+   "h",
+   "2. Funciones con inteligencia artificial"
+  ],
+  [
+   "p",
+   "Solo cuando tú lo pides (convertir fotos, planillas o textos a PGN, o detectar diagramas en libros), el archivo o imagen elegido se envía al servicio de IA de Google Gemini para procesarlo. No se guarda en nuestros servidores. Consulta la política de Google en policies.google.com/privacy."
+  ],
+  [
+   "h",
+   "3. Servicios externos"
+  ],
+  [
+   "p",
+   "La app descarga el motor de análisis y las fuentes tipográficas desde servidores públicos de contenido. Estos servicios pueden registrar tu dirección IP como cualquier petición web."
+  ],
+  [
+   "h",
+   "4. Publicidad y rastreo"
+  ],
+  [
+   "p",
+   "No hay anuncios, cookies de rastreo ni analítica de terceros."
+  ],
+  [
+   "h",
+   "5. Menores"
+  ],
+  [
+   "p",
+   "La app es apta para todas las edades y no recoge datos personales de menores."
+  ],
+  [
+   "h",
+   "6. Borrar tus datos"
+  ],
+  [
+   "p",
+   "Puedes borrar libros y bases desde la app, o eliminar todos los datos borrando los datos del sitio en tu navegador o desinstalando la app."
+  ],
+  [
+   "h",
+   "7. Contacto"
+  ],
+  [
+   "p",
+   "Para cualquier duda sobre privacidad, contacta con el desarrollador a través de la ficha de la app en la tienda."
+  ]
+ ],
+ "knights-leap": [
+  [
+   "p",
+   "Última actualización: 19 de octubre de 2026"
+  ],
+  [
+   "p",
+   "Knight Rush es un minijuego educativo de ajedrez. Esta política explica qué información se trata al usarlo."
+  ],
+  [
+   "h",
+   "1. Datos que recogemos"
+  ],
+  [
+   "p",
+   "Ninguno. No pedimos registro, nombre, correo, ubicación ni ningún otro dato personal. No usamos publicidad, analítica de terceros ni cookies de seguimiento."
+  ],
+  [
+   "h",
+   "2. Datos guardados en tu dispositivo"
+  ],
+  [
+   "p",
+   "Tu récord, el nivel alcanzado y un identificador aleatorio para las bonificaciones QR se guardan solo en el almacenamiento local de tu dispositivo. Nunca se envían a ningún servidor. Puedes borrarlos eliminando los datos de la app o del navegador."
+  ],
+  [
+   "h",
+   "3. Códigos QR de bonificación"
+  ],
+  [
+   "p",
+   "El código QR solo contiene el nombre de la app, un identificador aleatorio, la pieza (caballo) y la fuerza. No contiene datos personales y solo se comparte si tú decides escanearlo o copiarlo."
+  ],
+  [
+   "h",
+   "4. Funcionamiento sin conexión"
+  ],
+  [
+   "p",
+   "La app guarda sus propios archivos en tu dispositivo para poder jugar sin internet. Las fuentes tipográficas se descargan de Google Fonts la primera vez."
+  ],
+  [
+   "h",
+   "5. Menores"
+  ],
+  [
+   "p",
+   "La app es apta para todas las edades y no recoge datos de menores."
+  ],
+  [
+   "h",
+   "6. Cambios"
+  ],
+  [
+   "p",
+   "Si cambiamos esta política, publicaremos la nueva versión en esta misma página."
+  ],
+  [
+   "h",
+   "7. Contacto"
+  ],
+  [
+   "p",
+   "Para cualquier duda: juanrafael@lacoladacrespins.es"
+  ]
+ ],
+ "interclubs-manager-26": [
+  [
+   "p",
+   "Última actualización: 5 de octubre de 2026"
+  ],
+  [
+   "h",
+   "1. Responsable"
+  ],
+  [
+   "p",
+   "Esta política se aplica a la aplicación Interclubs Manager 26 (web y Android). Contacto: juanrafael@lacoladacrespins.es ."
+  ],
+  [
+   "h",
+   "2. Datos que recogemos"
+  ],
+  [
+   "p",
+   "No recogemos datos personales. No pedimos registro, nombre, correo, ubicación ni contactos. La partida (club, jugadores, ligas, compras y progreso) se guarda únicamente en el almacenamiento local de tu dispositivo y nunca se envía a nuestros servidores."
+  ],
+  [
+   "h",
+   "3. Uso de la cámara"
+  ],
+  [
+   "p",
+   "La cámara solo se usa, si tú lo permites, para leer códigos QR de recompensas en la pantalla \"Canjear QR\". La lectura se hace en el propio dispositivo: no se graban, guardan ni envían imágenes ni vídeo. Puedes retirar el permiso cuando quieras en los ajustes de tu teléfono."
+  ],
+  [
+   "h",
+   "4. Compartición con terceros"
+  ],
+  [
+   "p",
+   "No compartimos, vendemos ni cedemos datos a terceros. La app no incluye publicidad, analíticas de terceros ni herramientas de rastreo."
+  ],
+  [
+   "h",
+   "5. Almacenamiento y borrado"
+  ],
+  [
+   "p",
+   "Los datos permanecen en tu dispositivo. Puedes borrarlos en cualquier momento eliminando los datos de la app o desinstalándola."
+  ],
+  [
+   "h",
+   "6. Menores"
+  ],
+  [
+   "p",
+   "La app es apta para todos los públicos y no recoge conscientemente información de menores."
+  ],
+  [
+   "h",
+   "7. Cambios"
+  ],
+  [
+   "p",
+   "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+  ]
+ ],
+ "rook-rush": [
+  [
+   "p",
+   "Última actualización: 18 de octubre de 2026"
+  ],
+  [
+   "h",
+   "1. Datos que recogemos"
+  ],
+  [
+   "p",
+   "Rook Rush no recoge, almacena en servidores, vende ni comparte ningún dato personal. No requiere registro, cuenta ni inicio de sesión."
+  ],
+  [
+   "h",
+   "2. Almacenamiento local"
+  ],
+  [
+   "p",
+   "El récord de puntuación y los códigos de bonificación conseguidos se guardan únicamente en el almacenamiento local de tu dispositivo. Puedes borrarlos en cualquier momento eliminando los datos de la app o del navegador."
+  ],
+  [
+   "h",
+   "3. Funcionamiento sin conexión"
+  ],
+  [
+   "p",
+   "La app guarda en caché sus propios archivos para poder jugar sin internet. Esta caché no contiene información personal."
+  ],
+  [
+   "h",
+   "4. Publicidad, analítica y terceros"
+  ],
+  [
+   "p",
+   "La app no muestra publicidad, no utiliza herramientas de seguimiento ni cookies de terceros. Solo se cargan las tipografías del juego desde Google Fonts."
+  ],
+  [
+   "h",
+   "5. Menores"
+  ],
+  [
+   "p",
+   "Rook Rush es apta para todas las edades y no recoge datos de menores."
+  ],
+  [
+   "h",
+   "6. Permisos"
+  ],
+  [
+   "p",
+   "La app no solicita acceso a cámara, ubicación, contactos ni micrófono. Copiar códigos usa el portapapeles solo cuando tú pulsas el botón."
+  ],
+  [
+   "h",
+   "7. Cambios y contacto"
+  ],
+  [
+   "p",
+   "Cualquier cambio en esta política se publicará en esta misma página. Para cualquier duda sobre privacidad, escribe a juanrafael@lacoladacrespins.es ."
+  ]
+ ],
+ "alfil-rompeplatos": [
+  [
+   "p",
+   "Última actualización: 8 de octubre de 2026"
+  ],
+  [
+   "h",
+   "1. Responsable"
+  ],
+  [
+   "p",
+   "Esta política se aplica a la aplicación Alfil Rompeplatos (web y Android). Responsable: Juan Rafael Mari Soto. Contacto: juanrafael@lacoladacrespins.es ."
+  ],
+  [
+   "h",
+   "2. Datos que recogemos"
+  ],
+  [
+   "p",
+   "No recogemos datos personales. No pedimos registro, nombre, correo, ubicación ni contactos. El récord de puntuación y las bonificaciones obtenidas se guardan únicamente en el almacenamiento local de tu dispositivo y nunca se envían a nuestros servidores."
+  ],
+  [
+   "h",
+   "3. Permisos"
+  ],
+  [
+   "p",
+   "La app no solicita permisos especiales (ni cámara, ni micrófono, ni ubicación). Copiar un código de bonificación solo usa el portapapeles cuando tú pulsas el botón."
+  ],
+  [
+   "h",
+   "4. Compartición con terceros"
+  ],
+  [
+   "p",
+   "No compartimos, vendemos ni cedemos datos a terceros. La app no incluye publicidad, analíticas de terceros ni herramientas de rastreo."
+  ],
+  [
+   "h",
+   "5. Almacenamiento y borrado"
+  ],
+  [
+   "p",
+   "Los datos permanecen en tu dispositivo. Puedes borrarlos en cualquier momento eliminando los datos de la app o desinstalándola."
+  ],
+  [
+   "h",
+   "6. Menores"
+  ],
+  [
+   "p",
+   "La app es apta para todos los públicos y no recoge conscientemente información de menores."
+  ],
+  [
+   "h",
+   "7. Cambios"
+  ],
+  [
+   "p",
+   "Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización."
+  ]
+ ],
+ "lector-codigo-barras": [
+  [
+   "p",
+   "Aviso importante: esta aplicación es una herramienta independiente desarrollada por shadow_codes para facilitar la gestión local de bonos a vecinos y comercios. No es una aplicación oficial, no representa al Ayuntamiento de L'Alcúdia de Crespins ni a ninguna entidad gubernamental, y no cuenta con patrocinio ni vinculación institucional. Para gestiones municipales oficiales, consulte la sede electrónica oficial (acrespins.sede.dival.es)."
+  ],
+  [
+   "p",
+   "Datos guardados: los códigos de bonos, el DNI y los datos del comercio se guardan solo en su dispositivo. No se envían a ningún servidor."
+  ],
+  [
+   "p",
+   "Cámara y archivos: se usan la cámara y el selector de archivos para leer el código de barras y adjuntar fotos acreditativas (DNI y justificante del bono). Estos archivos se guardan exclusivamente en la memoria de su dispositivo; nunca se suben, transmiten ni comparten con servidores externos ni terceros."
+  ],
+  [
+   "p",
+   "Enlaces externos: al abrir webs externas (bonocomercioalcudia.com, sede electrónica, Google Play), se aplican sus propias políticas."
+  ],
+  [
+   "p",
+   "Borrar datos: puede borrar los bonos y fotos desde la app o desinstalarla."
+  ],
+  [
+   "p",
+   "Responsable y contacto: shadow_codes — juanrafael@lacoladacrespins.es . Escriba a este correo para consultar o eliminar sus datos."
+  ],
+  [
+   "p",
+   "Última actualización: octubre de 2026."
+  ]
+ ],
+ "cromos-ajedrez": [
+  [
+   "p",
+   "Última actualización: 19 de octubre de 2026"
+  ],
+  [
+   "h",
+   "1. Responsable"
+  ],
+  [
+   "p",
+   "Responsable de la app «Cromos de Ajedrez». Contacto: juanrafael@lacoladacrespins.es ."
+  ],
+  [
+   "h",
+   "2. Datos que usamos"
+  ],
+  [
+   "p",
+   "Nombre, club, ELO, respuestas del cuestionario y ejercicios, y de forma opcional la foto del jugador y el escudo del club. Estos datos solo sirven para generar el cromo."
+  ],
+  [
+   "h",
+   "3. Dónde se procesan"
+  ],
+  [
+   "p",
+   "Todo se procesa en tu propio dispositivo. No enviamos tus datos, fotos ni respuestas a ningún servidor, no creamos cuentas y no los compartimos ni vendemos a terceros."
+  ],
+  [
+   "h",
+   "4. Código QR"
+  ],
+  [
+   "p",
+   "El QR del cromo contiene el nombre corto, la nota y las mejoras del cromo. Solo se comparte si tú decides mostrarlo, imprimirlo o copiarlo en otra app (por ejemplo, Chess Club Manager)."
+  ],
+  [
+   "h",
+   "5. Almacenamiento y modo sin conexión"
+  ],
+  [
+   "p",
+   "La app guarda sus propios archivos en el navegador para funcionar sin internet. No usamos cookies publicitarias ni herramientas de rastreo."
+  ],
+  [
+   "h",
+   "6. Menores"
+  ],
+  [
+   "p",
+   "La app es apta para todas las edades. Como no recogemos datos en servidores, no tratamos datos de menores. Recomendamos que los menores la usen con supervisión de un adulto al subir fotos."
+  ],
+  [
+   "h",
+   "7. Tus derechos"
+  ],
+  [
+   "p",
+   "Puedes borrar todos los datos cerrando la app o borrando los datos del navegador. Para cualquier consulta o para ejercer tus derechos de acceso, rectificación o supresión, escribe a juanrafael@lacoladacrespins.es ."
+  ],
+  [
+   "h",
+   "8. Cambios"
+  ],
+  [
+   "p",
+   "Si cambiamos esta política, publicaremos la nueva versión en esta misma página."
+  ]
+ ],
+ "peon-arcade": [
+  [
+   "p",
+   "Última actualización: 11 de octubre de 2026"
+  ],
+  [
+   "p",
+   "Peón Arcade es un juego educativo de ajedrez. Esta política explica qué datos usa la aplicación."
+  ],
+  [
+   "h",
+   "1. Datos que recogemos"
+  ],
+  [
+   "p",
+   "Ninguno. No pedimos registro, nombre, correo, ubicación ni ningún dato personal. No usamos publicidad, analítica ni rastreadores de terceros."
+  ],
+  [
+   "h",
+   "2. Datos guardados en tu dispositivo"
+  ],
+  [
+   "p",
+   "Tu progreso (niveles superados, puntuación récord, experiencia y lecciones) se guarda únicamente en el almacenamiento local de tu navegador o dispositivo. Nunca se envía a ningún servidor. Puedes borrarlo en cualquier momento eliminando los datos de la app."
+  ],
+  [
+   "h",
+   "3. Funcionamiento sin conexión"
+  ],
+  [
+   "p",
+   "La app guarda una copia de sus archivos en caché para poder jugar sin internet. Esta caché no contiene datos personales."
+  ],
+  [
+   "h",
+   "4. Códigos QR de bonificación"
+  ],
+  [
+   "p",
+   "Los códigos QR se generan en tu dispositivo a partir de tu progreso y solo contienen un identificador y la fuerza de la bonificación. No incluyen datos personales."
+  ],
+  [
+   "h",
+   "5. Menores"
+  ],
+  [
+   "p",
+   "La app es apta para todas las edades y no recoge datos de menores."
+  ],
+  [
+   "h",
+   "6. Cambios y contacto"
+  ],
+  [
+   "p",
+   "Si cambiamos esta política, publicaremos la nueva versión en esta página. Para cualquier duda, contacta con el desarrollador a través de la ficha de la app en la tienda."
+  ]
+ ],
+ "sazon-recetario": [
+  [
+   "p",
+   "Última actualización: 15 de septiembre de 2026"
+  ],
+  [
+   "h",
+   "1. Información general"
+  ],
+  [
+   "p",
+   "La aplicación Sazón es operada como un servicio de recetario e identificación de ingredientes mediante IA."
+  ],
+  [
+   "p",
+   "Contacto de soporte/privacidad: purificacionrafa@gmail.com"
+  ],
+  [
+   "h",
+   "2. Datos recopilados y uso"
+  ],
+  [
+   "li",
+   "Imágenes y fotografías: las fotos de ingredientes o recetas que el usuario escanea se procesan únicamente con el fin de generar las sugerencias culinarias. No se almacenan de forma permanente ni se comparten con terceros no autorizados."
+  ],
+  [
+   "li",
+   "Datos de uso y dispositivo: se pueden recopilar identificadores de dispositivo y datos de red aproximados para el correcto funcionamiento de la app y la entrega de contenidos."
+  ],
+  [
+   "h",
+   "3. Derechos del usuario"
+  ],
+  [
+   "p",
+   "El usuario puede dejar de recopilar información en cualquier momento desinstalando la aplicación o borrando el almacenamiento local (localStorage) de su navegador o dispositivo."
+  ]
+ ],
+ "mochila-digital": [
+  [
+   "h",
+   "Política de privacidad"
+  ],
+  [
+   "p",
+   "Última actualización: 21 de octubre de 2026"
+  ],
+  [
+   "h",
+   "Responsable y contacto"
+  ],
+  [
+   "p",
+   "Responsable: Juan Rafael Mari Soto. Para consultas sobre esta política o ejercer derechos: juanrafael@lacoladacrespins.es ."
+  ],
+  [
+   "h",
+   "Qué información se guarda y para qué"
+  ],
+  [
+   "p",
+   "La app organiza fichas con NIA opcional, nombre del alumno, etapa educativa, centro, dirección de su web y enlaces adicionales o de comunicación. Estos datos se introducen voluntariamente y se guardan localmente en el navegador o la instalación de la app de este dispositivo. No existe una cuenta de usuario ni una base de datos propia de fichas en línea. El NIA no permite consultar automáticamente expedientes oficiales. Introduce únicamente los datos necesarios y de alumnos respecto de los que tengas autorización."
+  ],
+  [
+   "h",
+   "Almacenamiento local y uso sin conexión"
+  ],
+  [
+   "p",
+   "Se utiliza almacenamiento local para conservar tus fichas y una caché técnica para abrir la app sin conexión tras una primera carga con internet. No se usan estos mecanismos para publicidad ni seguimiento comercial. Las fichas permanecen hasta que las elimines o borres los datos del sitio. Los recursos técnicos pueden renovarse con las actualizaciones. Las webs escolares, plataformas y redes externas necesitan internet y no están disponibles offline por el hecho de instalar esta app."
+  ],
+  [
+   "h",
+   "Servicios externos y alojamiento"
+  ],
+  [
+   "p",
+   "La app solicita iconos de sitios a Google y tipografías a Google Fonts. Estas solicitudes pueden transmitir la dirección IP, información del navegador y el dominio del enlace solicitado. Al abrir una web, dentro del visor o fuera de la app, conectas con el proveedor de esa web y se aplica su propia política de privacidad, cookies y posibles transferencias internacionales. No compartimos deliberadamente los campos de las fichas con esos servicios. El alojamiento y la distribución de la app pueden procesar datos técnicos de conexión para servirla y protegerla; consulta también la política de Lovable . No controlamos las cookies, los plazos de conservación ni el tratamiento de los sitios externos."
+  ],
+  [
+   "h",
+   "Permisos, menores y seguridad"
+  ],
+  [
+   "p",
+   "La app no solicita cámara, micrófono, ubicación ni contactos. Está orientada a familias y personas autorizadas para organizar enlaces escolares, no a recopilar datos de menores. Protege el dispositivo: quien tenga acceso a este navegador puede ver las fichas. No guardes contraseñas, expedientes, información médica ni otros datos sensibles en nombres o enlaces. Mochila Digital no es una app oficial de la Generalitat, de los centros educativos ni de las plataformas enlazadas."
+  ],
+  [
+   "h",
+   "Eliminación y derechos"
+  ],
+  [
+   "p",
+   "Puedes eliminar cada ficha con «Eliminar». Para borrar todos los datos locales y la caché, borra los datos del sitio desde los ajustes de tu navegador; desinstalar puede no borrar el almacenamiento del navegador. No podemos recuperar fichas eliminadas ni acceder remotamente a tus datos locales. Para solicitudes de acceso, rectificación, supresión, oposición o limitación relacionadas con información que pueda tratar el responsable, escribe al contacto indicado. Cuando corresponda, puedes reclamar ante la Agencia Española de Protección de Datos en www.aepd.es ."
+  ],
+  [
+   "h",
+   "Cambios"
+  ],
+  [
+   "p",
+   "Esta política se actualizará cuando cambien las funciones o los servicios utilizados. Si se incorporan cuentas, sincronización o nuevos tratamientos de datos, se informará antes de utilizarlos."
+  ]
+ ]
+}

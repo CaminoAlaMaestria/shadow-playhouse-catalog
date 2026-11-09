@@ -1,6 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { LegalPage } from "@/components/site";
-import { CONTACT_EMAIL } from "@/lib/apps";
+import { APPS, CONTACT_EMAIL } from "@/lib/apps";
 
 export const Route = createFileRoute("/privacidad")({
   head: () => ({
@@ -20,6 +20,8 @@ export const Route = createFileRoute("/privacidad")({
       <p>Los datos técnicos se utilizan únicamente para mejorar la estabilidad y el funcionamiento de las aplicaciones. No vendemos ni cedemos datos a terceros.</p>
       <h2>Menores</h2>
       <p>No recopilamos conscientemente información personal de menores de 13 años.</p>
+      <h2>Política de cada aplicación</h2>
+      <ul>{APPS.map((a) => <li key={a.slug}><Link to="/privacidad/$slug" params={{ slug: a.slug }}>{a.name}</Link></li>)}</ul>
       <h2>Contacto</h2>
       <p>Para cualquier consulta o solicitud de eliminación de datos: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     </LegalPage>
