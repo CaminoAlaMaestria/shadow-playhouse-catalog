@@ -153,7 +153,8 @@ export const APPS: AppInfo[] = [
     features: ["Álbumes coleccionables", "Cromos con QR", "Intercambio", "Diseño premium"],
   }),
   {
-    slug: "knights-leap", name: "Knight Rush", category: "Puzzle · Arcade", group: "Juegos", status: "soon",
+    slug: "knights-leap", name: "Knight Rush", category: "Puzzle · Arcade", group: "Juegos", status: "published",
+    playUrl: search("Knight Rush"),
     tagline: "Salta. Resuelve. Escapa. Repite.",
     description: "Un puzzle arcade en el que guías al caballo con su salto en L por mundos llenos de trampas: el suelo es lava, salta de mueble en mueble y recoge las gemas.",
     features: ["Dificultad progresiva", "Movimiento real del caballo", "Puntuaciones y récords", "Estética neón"],
