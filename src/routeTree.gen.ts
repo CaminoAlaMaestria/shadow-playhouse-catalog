@@ -14,6 +14,7 @@ import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as SoporteRouteImport } from './routes/soporte'
 import { Route as TerminosRouteImport } from './routes/terminos'
 import { Route as AppsSlugRouteImport } from './routes/apps.$slug'
+import { Route as PrivacidadSlugRouteImport } from './routes/privacidad_.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -40,6 +41,11 @@ const AppsSlugRoute = AppsSlugRouteImport.update({
   path: '/apps/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacidadSlugRoute = PrivacidadSlugRouteImport.update({
+  id: '/privacidad_/$slug',
+  path: '/privacidad/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -47,6 +53,7 @@ export interface FileRoutesByFullPath {
   '/soporte': typeof SoporteRoute
   '/terminos': typeof TerminosRoute
   '/apps/$slug': typeof AppsSlugRoute
+  '/privacidad/$slug': typeof PrivacidadSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -54,6 +61,7 @@ export interface FileRoutesByTo {
   '/soporte': typeof SoporteRoute
   '/terminos': typeof TerminosRoute
   '/apps/$slug': typeof AppsSlugRoute
+  '/privacidad/$slug': typeof PrivacidadSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -62,14 +70,33 @@ export interface FileRoutesById {
   '/soporte': typeof SoporteRoute
   '/terminos': typeof TerminosRoute
   '/apps/$slug': typeof AppsSlugRoute
+  '/privacidad_/$slug': typeof PrivacidadSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/privacidad' | '/soporte' | '/terminos' | '/apps/$slug'
+  fullPaths:
+    | '/'
+    | '/privacidad'
+    | '/soporte'
+    | '/terminos'
+    | '/apps/$slug'
+    | '/privacidad/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/privacidad' | '/soporte' | '/terminos' | '/apps/$slug'
+  to:
+    | '/'
+    | '/privacidad'
+    | '/soporte'
+    | '/terminos'
+    | '/apps/$slug'
+    | '/privacidad/$slug'
   id:
-    '__root__' | '/' | '/privacidad' | '/soporte' | '/terminos' | '/apps/$slug'
+    | '__root__'
+    | '/'
+    | '/privacidad'
+    | '/soporte'
+    | '/terminos'
+    | '/apps/$slug'
+    | '/privacidad_/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -78,6 +105,7 @@ export interface RootRouteChildren {
   SoporteRoute: typeof SoporteRoute
   TerminosRoute: typeof TerminosRoute
   AppsSlugRoute: typeof AppsSlugRoute
+  PrivacidadSlugRoute: typeof PrivacidadSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -117,6 +145,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacidad_/$slug': {
+      id: '/privacidad_/$slug'
+      path: '/privacidad/$slug'
+      fullPath: '/privacidad/$slug'
+      preLoaderRoute: typeof PrivacidadSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -126,6 +161,7 @@ const rootRouteChildren: RootRouteChildren = {
   SoporteRoute: SoporteRoute,
   TerminosRoute: TerminosRoute,
   AppsSlugRoute: AppsSlugRoute,
+  PrivacidadSlugRoute: PrivacidadSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
