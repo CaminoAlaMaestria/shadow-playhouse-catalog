@@ -1,7 +1,7 @@
 import data from "./privacy-data.json";
 
 export type Block = ["h" | "p" | "li", string];
-const DATA = data as Record<string, Block[]>;
+const DATA = data as unknown as Record<string, Block[]>;
 
 /** Generic Shadow Codes policy for apps without their own text yet. */
 const generic = (name: string): Block[] => [
