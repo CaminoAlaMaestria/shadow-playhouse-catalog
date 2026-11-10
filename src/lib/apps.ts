@@ -66,7 +66,7 @@ const pub = (a: P): AppInfo => ({
 
 export const APPS: AppInfo[] = [
   pub({
-    slug: "interclubs-manager-26", name: "Interclubs Manager 26", category: "Juegos de mesa", group: "Juegos", icon: iManager.url,
+    slug: "interclubs-manager-26", video: "https://www.youtube.com/embed/TkGE1vlsXX4", name: "Interclubs Manager 26", category: "Juegos de mesa", group: "Juegos", icon: iManager.url,
     tagline: "Gestiona tu club de ajedrez y llévalo a lo más alto.",
     description: "Juego de gestión en el que diriges un club de ajedrez durante la temporada Interclubs: plantilla, alineaciones y resultados.",
     features: ["Gestión de plantilla y alineaciones", "Temporada completa de Interclubs", "Progresión del club", "Estética ilustrada"],
@@ -123,7 +123,7 @@ export const APPS: AppInfo[] = [
     requirements: ["Android 5.0 o superior", "Cámara"],
   }),
   pub({
-    slug: "pgn-scribe", name: "PGN Scribe", category: "Deportes", group: "Deportes/Ajedrez", icon: iPgn.url,
+    slug: "pgn-scribe", video: "https://www.youtube.com/embed/D8qSe4i5Y-4", name: "PGN Scribe", category: "Deportes", group: "Deportes/Ajedrez", icon: iPgn.url,
     tagline: "Anota tus partidas de ajedrez en formato PGN.",
     description: "Planilla digital para registrar partidas, exportarlas en PGN y analizarlas después.",
     features: ["Anotación jugada a jugada", "Exportación PGN", "Archivo de partidas", "Compartir partidas"],
@@ -141,13 +141,13 @@ export const APPS: AppInfo[] = [
     features: ["Emparejamientos por ronda", "Clasificación en vivo", "Información del torneo", "Avisos a jugadores"],
   }),
   pub({
-    slug: "sazon-recetario", name: "Sazón: tu recetario con IA", category: "Comer y beber", group: "Utilidades", icon: iSazon.url,
+    slug: "sazon-recetario", video: "https://www.youtube.com/embed/4G5DDk5QHbE", name: "Sazón: tu recetario con IA", category: "Comer y beber", group: "Utilidades", icon: iSazon.url,
     tagline: "Tu recetario personal con ayuda de la IA.",
     description: "Guarda tus recetas y genera nuevas ideas de cocina con inteligencia artificial a partir de los ingredientes que tienes.",
     features: ["Recetario personal", "Ideas de recetas con IA", "Búsqueda por ingredientes", "Lista de la compra"],
   }),
   pub({
-    slug: "cromos-ajedrez", name: "Cromos de Ajedrez", category: "Deportes", group: "Deportes/Ajedrez", icon: iCromos.url,
+    slug: "cromos-ajedrez", video: "https://www.youtube.com/embed/aySkQGEywz4", name: "Cromos de Ajedrez", category: "Deportes", group: "Deportes/Ajedrez", icon: iCromos.url,
     tagline: "Colecciona cromos de piezas y jugadores.",
     description: "Colecciona, intercambia y completa álbumes de cromos de ajedrez con códigos QR.",
     features: ["Álbumes coleccionables", "Cromos con QR", "Intercambio", "Diseño premium"],
