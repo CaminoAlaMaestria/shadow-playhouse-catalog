@@ -1,0 +1,48 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { ArrowLeft } from "lucide-react";
+import { getApp, CONTACT_EMAIL } from "@/lib/apps";
+import { LegalPage } from "@/components/site";
+
+export const Route = createFileRoute("/terminos_/$slug")({
+  loader: ({ params }) => {
+    const app = getApp(params.slug);
+    if (!app) throw notFound();
+    return { slug: app.slug };
+  },
+  head: ({ loaderData }) => {
+    const app = loaderData ? getApp(loaderData.slug) : undefined;
+    if (!app) return { meta: [{ title: "Términos no disponibles — Shadow Codes" }, { name: "robots", content: "noindex" }] };
+    const t = `Términos del servicio de ${app.name} — Shadow Codes`;
+    const d = `Términos y condiciones de uso de la app ${app.name}, publicada por Shadow Codes en Google Play.`;
+    return { meta: [{ title: t }, { name: "description", content: d }, { property: "og:title", content: t }, { property: "og:description", content: d }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary" }] };
+  },
+  component: AppTerms,
+});
+
+function AppTerms() {
+  const app = getApp(Route.useLoaderData().slug)!;
+  return (
+    <LegalPage title={`Términos del servicio — ${app.name}`}>
+      <p><Link to="/apps/$slug" params={{ slug: app.slug }} className="inline-flex items-center gap-1"><ArrowLeft className="h-4 w-4" />Ver ficha de {app.name}</Link></p>
+      <p>Estos términos regulan la descarga y el uso de la aplicación «{app.name}» (la «App»), desarrollada y publicada por Shadow Codes en Google Play. Al instalar o usar la App aceptas estos términos.</p>
+      <h2>1. Licencia de uso</h2>
+      <p>Shadow Codes te concede una licencia personal, limitada, no exclusiva e intransferible para usar {app.name} en tus dispositivos Android con fines privados y no comerciales.</p>
+      <h2>2. Usos no permitidos</h2>
+      <p>No está permitido copiar, modificar, redistribuir, vender, descompilar o aplicar ingeniería inversa a la App, ni usar trucos, bots o programas que alteren su funcionamiento.</p>
+      <h2>3. Propiedad intelectual</h2>
+      <p>El código, gráficos, sonidos, personajes, textos y marcas de {app.name} son propiedad de Shadow Codes o de sus licenciantes.</p>
+      <h2>4. Compras y contenido digital</h2>
+      <p>Las descargas y posibles compras dentro de la App se gestionan a través de Google Play y se rigen por sus condiciones y política de reembolsos. El contenido virtual no tiene valor monetario fuera de la App.</p>
+      <h2>5. Actualizaciones y disponibilidad</h2>
+      <p>Podemos actualizar, modificar o retirar funciones de la App en cualquier momento para mejorarla o por motivos técnicos o legales.</p>
+      <h2>6. Limitación de responsabilidad</h2>
+      <p>La App se ofrece «tal cual». En la medida permitida por la ley, Shadow Codes no responde de daños derivados de un uso indebido o de interrupciones del servicio.</p>
+      <h2>7. Privacidad</h2>
+      <p>El tratamiento de tus datos se describe en la <Link to="/privacidad/$slug" params={{ slug: app.slug }}>política de privacidad de {app.name}</Link>.</p>
+      <h2>8. Cambios y legislación</h2>
+      <p>Podemos actualizar estos términos; la versión vigente estará siempre en esta página. Se rigen por la legislación española.</p>
+      <h2>9. Contacto</h2>
+      <p>Shadow Codes — <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+    </LegalPage>
+  );
+}

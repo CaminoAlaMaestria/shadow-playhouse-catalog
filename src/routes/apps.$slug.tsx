@@ -91,7 +91,7 @@ function AppDetail() {
             <h3 className="font-display text-lg font-semibold">Privacidad y soporte</h3>
             <ul className="mt-4 space-y-2 text-sm">
               <li><Link to="/privacidad/$slug" params={{ slug: app.slug }} className="text-accent hover:underline">Política de privacidad de {app.name}</Link></li>
-              <li><Link to="/terminos" className="text-accent hover:underline">Términos de uso</Link></li>
+              <li><Link to="/terminos/$slug" params={{ slug: app.slug }} className="text-accent hover:underline">Términos del servicio de {app.name}</Link></li>
               <li><Link to="/soporte" className="text-accent hover:underline">Soporte técnico</Link></li>
               <li className="text-muted-foreground">{CONTACT_EMAIL}</li>
             </ul>
