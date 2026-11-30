@@ -198,7 +198,6 @@ export const APPS: AppInfo[] = [
     category: "Reproductores y editores de vídeo",
     group: "Herramientas",
     status: "soon",
-    webUrl: "https://dvd-retro-studio.vercel.app/",
     video: "/videos/dvd-retro-studio-demo.webm",
     tagline: "Convierte tus vídeos y recuerdos en un DVD interactivo o cinta VHS.",
     description:

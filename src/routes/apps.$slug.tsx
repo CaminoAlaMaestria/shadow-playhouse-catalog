@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, ExternalLink, Lock, PlayCircle } from "lucide-react";
+import { ArrowLeft, Lock, PlayCircle } from "lucide-react";
 import { getApp, CONTACT_EMAIL } from "@/lib/apps";
 import { IconPhone, PageShell, Phone, PlayButton } from "@/components/site";
 
@@ -46,14 +46,7 @@ function AppDetail() {
               <p className="text-lg text-muted-foreground">{app.tagline}</p>
               <p className="max-w-2xl text-muted-foreground">{app.description}</p>
               {app.playUrl ? <PlayButton href={app.playUrl} /> : (
-                <div className="flex flex-wrap items-center gap-3">
-                  <p className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-3 text-sm text-muted-foreground"><Lock className="h-4 w-4 text-accent" />En desarrollo — disponible próximamente en Google Play.</p>
-                  {app.webUrl && (
-                    <a href={app.webUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground shadow-glow transition hover:opacity-90">
-                      Probar versión web <ExternalLink className="h-4 w-4" />
-                    </a>
-                  )}
-                </div>
+                <p className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-3 text-sm text-muted-foreground"><Lock className="h-4 w-4 text-accent" />En desarrollo — disponible próximamente en Google Play.</p>
               )}
             </div>
             {app.cover ? <img src={app.cover} alt={app.name} className="w-full rounded-3xl border border-border object-cover shadow-glow" /> : app.screenshots[0] ? <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-56" /> : <IconPhone icon={app.icon!} name={app.name} className="mx-auto w-56" />}
