@@ -644,5 +644,55 @@
    "p",
    "Esta política se actualizará cuando cambien las funciones o los servicios utilizados. Si se incorporan cuentas, sincronización o nuevos tratamientos de datos, se informará antes de utilizarlos."
   ]
+ ],
+ "dvd-retro-studio": [
+  [
+   "p",
+   "Última actualización: 22 de noviembre de 2026"
+  ],
+  [
+   "p",
+   "DVD Retro Studio (\"la app\") es un estudio multimedia local desarrollado por Shadow Codes para crear discos virtuales DVD/VHS, pases de fotos y grabaciones con efectos retro directamente en tu dispositivo."
+  ],
+  [
+   "h",
+   "1. Procesamiento 100 % local y sin subidas"
+  ],
+  [
+   "p",
+   "Todos los vídeos, audios, fotografías, proyectos y exportaciones ZIP se procesan y guardan exclusivamente en tu dispositivo mediante el almacenamiento local del navegador (IndexedDB). No subimos ni almacenamos tus archivos en servidores externos."
+  ],
+  [
+   "h",
+   "2. Permisos opcionales de cámara, micrófono y pantalla"
+  ],
+  [
+   "li",
+   "Cámara y capturadora USB/VHS: solo se utilizan cuando abres el Estudio de grabación o el modo PiP para grabar vídeo o digitalizar cintas."
+  ],
+  [
+   "li",
+   "Micrófono: solo se utiliza si activas la captura de voz o audio externo en el Estudio."
+  ],
+  [
+   "li",
+   "Captura de pantalla: solo cuando eliges explícitamente grabar tu pantalla o usar el modo combinado Pantalla + Cámara."
+  ],
+  [
+   "h",
+   "3. Analítica, publicidad y terceros"
+  ],
+  [
+   "p",
+   "La aplicación no incluye publicidad, rastreadores ni perfiles de usuario, y no vende ni comparte datos personales con terceros."
+  ],
+  [
+   "h",
+   "4. Eliminación de datos"
+  ],
+  [
+   "p",
+   "Puedes borrar proyectos individuales desde la biblioteca de la app o eliminar todos los datos guardados borrando el almacenamiento de la aplicación en tu navegador o dispositivo."
+  ]
  ]
 }

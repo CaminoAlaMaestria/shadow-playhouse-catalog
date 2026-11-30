@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Instagram, Mail } from "lucide-react";
-import emblem from "@/assets/emblem.png.asset.json";
+import emblem from "@/assets/emblem.png";
 import { CONTACT_EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/apps";
 import type { ReactNode } from "react";
 
@@ -8,7 +8,7 @@ export function Logo() {
   return (
     <Link to="/" className="flex items-center gap-3">
       <span className="grid h-11 w-11 place-items-center overflow-hidden rounded-xl bg-foreground">
-        <img src={emblem.url} alt="Shadow Codes" className="h-10 w-10 object-contain" />
+        <img src={emblem} alt="Shadow Codes" className="h-10 w-10 object-contain" />
       </span>
       <span className="leading-tight">
         <span className="block font-display text-lg font-bold tracking-wide">

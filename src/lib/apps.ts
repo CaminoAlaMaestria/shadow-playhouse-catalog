@@ -1,25 +1,32 @@
 import interclubs from "@/assets/interclubs.jpg";
-import krCover from "@/assets/knight-rush-cover.jpg.asset.json";
-import krPlay from "@/assets/knight-rush-gameplay.png.asset.json";
-import krIcon from "@/assets/knight-rush-icon.jpg.asset.json";
-import aaBoard from "@/assets/ajedrez-alternativo-tablero.png.asset.json";
-import drCover from "@/assets/dama-rush-cover.png.asset.json";
-import drHome from "@/assets/dama-rush-home.png.asset.json";
-import drPlay from "@/assets/dama-rush-gameplay.png.asset.json";
-import iManager from "@/assets/icons/interclubs-manager-26.png.asset.json";
-import iFacv from "@/assets/icons/interclubs-facv.png.asset.json";
-import iRook from "@/assets/icons/rook-rush.png.asset.json";
-import iMochila from "@/assets/icons/mochila-digital.png.asset.json";
-import iAlfil from "@/assets/icons/alfil-rompeplatos.png.asset.json";
-import iPeon from "@/assets/icons/peon-arcade.png.asset.json";
-import iPrimitiva from "@/assets/icons/interclubs26-primitiva-xativa.png.asset.json";
-import iXativa from "@/assets/icons/ajedrez-xativa.png.asset.json";
-import iBarras from "@/assets/icons/lector-codigo-barras.png.asset.json";
-import iPgn from "@/assets/icons/pgn-scribe.png.asset.json";
-import iTrivial from "@/assets/icons/trivial-chess.png.asset.json";
-import iMasnou from "@/assets/icons/torneo-masnou.png.asset.json";
-import iSazon from "@/assets/icons/sazon-recetario.png.asset.json";
-import iCromos from "@/assets/icons/cromos-ajedrez.png.asset.json";
+import krCover from "@/assets/knight-rush-cover.jpg";
+import krPlay from "@/assets/knight-rush-gameplay.png";
+import krIcon from "@/assets/knight-rush-icon.jpg";
+import aaBoard from "@/assets/ajedrez-alternativo-tablero.png";
+import drCover from "@/assets/dama-rush-cover.png";
+import drHome from "@/assets/dama-rush-home.png";
+import drPlay from "@/assets/dama-rush-gameplay.png";
+import dvdCover from "@/assets/dvd-retro-studio-cover.png";
+import dvdShot1 from "@/assets/dvd-retro-studio-1.jpg";
+import dvdShot2 from "@/assets/dvd-retro-studio-2.jpg";
+import dvdShot3 from "@/assets/dvd-retro-studio-3.jpg";
+import dvdShot4 from "@/assets/dvd-retro-studio-4.jpg";
+import dvdShot5 from "@/assets/dvd-retro-studio-5.jpg";
+import iManager from "@/assets/icons/interclubs-manager-26.png";
+import iFacv from "@/assets/icons/interclubs-facv.png";
+import iRook from "@/assets/icons/rook-rush.png";
+import iMochila from "@/assets/icons/mochila-digital.png";
+import iAlfil from "@/assets/icons/alfil-rompeplatos.png";
+import iPeon from "@/assets/icons/peon-arcade.png";
+import iPrimitiva from "@/assets/icons/interclubs26-primitiva-xativa.png";
+import iXativa from "@/assets/icons/ajedrez-xativa.png";
+import iBarras from "@/assets/icons/lector-codigo-barras.png";
+import iPgn from "@/assets/icons/pgn-scribe.png";
+import iTrivial from "@/assets/icons/trivial-chess.png";
+import iMasnou from "@/assets/icons/torneo-masnou.png";
+import iSazon from "@/assets/icons/sazon-recetario.png";
+import iCromos from "@/assets/icons/cromos-ajedrez.png";
+import iDvd from "@/assets/icons/dvd-retro-studio.png";
 
 export const CONTACT_EMAIL = "shadow_codes@hotmail.com";
 export const INSTAGRAM_URL = "https://www.instagram.com/shadow_codes.estudio/";
@@ -45,7 +52,9 @@ export type AppInfo = {
   /** Wide cover artwork shown on cards */
   cover?: string;
   playUrl?: string;
-  /** YouTube embed URL or MP4 URL. Empty = placeholder shown. */
+  /** Optional live web/PWA URL */
+  webUrl?: string;
+  /** YouTube embed URL or MP4/WebM URL. Empty = placeholder shown. */
   video?: string;
 };
 
@@ -66,13 +75,13 @@ const pub = (a: P): AppInfo => ({
 
 export const APPS: AppInfo[] = [
   pub({
-    slug: "interclubs-manager-26", video: "https://www.youtube.com/embed/TkGE1vlsXX4", name: "Interclubs Manager 26", category: "Juegos de mesa", group: "Juegos", icon: iManager.url,
+    slug: "interclubs-manager-26", video: "https://www.youtube.com/embed/TkGE1vlsXX4", name: "Interclubs Manager 26", category: "Juegos de mesa", group: "Juegos", icon: iManager,
     tagline: "Gestiona tu club de ajedrez y llévalo a lo más alto.",
     description: "Juego de gestión en el que diriges un club de ajedrez durante la temporada Interclubs: plantilla, alineaciones y resultados.",
     features: ["Gestión de plantilla y alineaciones", "Temporada completa de Interclubs", "Progresión del club", "Estética ilustrada"],
   }),
   pub({
-    slug: "interclubs-facv", name: "Interclubs FACV", category: "Deportes", group: "Deportes/Ajedrez", icon: iFacv.url,
+    slug: "interclubs-facv", name: "Interclubs FACV", category: "Deportes", group: "Deportes/Ajedrez", icon: iFacv,
     tagline: "Resultados, clubes y sedes de la federación en tu bolsillo.",
     description: "App oficial para consultar resultados de las jornadas Interclubs, información de clubes participantes y sedes de la federación.",
     features: ["Resultados por jornada y categoría", "Directorio de clubes", "Sedes con acceso al mapa", "Interfaz rápida y ligera"],
@@ -80,74 +89,74 @@ export const APPS: AppInfo[] = [
     playUrl: "https://play.google.com/store/apps/details?id=io.kodular.adrianmpts.InterclubsFacv",
   }),
   pub({
-    slug: "rook-rush", name: "Rook Rush", category: "Arcade", group: "Juegos", icon: iRook.url,
+    slug: "rook-rush", name: "Rook Rush", category: "Arcade", group: "Juegos", icon: iRook,
     tagline: "Arcade de velocidad protagonizado por la torre.",
     description: "Lanza la torre a toda velocidad por un tablero neón, esquiva obstáculos y bate tu récord.",
     features: ["Partidas rápidas", "Dificultad creciente", "Récords de puntuación", "Estética neón"],
   }),
   pub({
-    slug: "mochila-digital", name: "Mochila Digital", category: "Educación", group: "Herramientas", icon: iMochila.url,
+    slug: "mochila-digital", name: "Mochila Digital", category: "Educación", group: "Herramientas", icon: iMochila,
     tagline: "Organiza tareas, horarios y material escolar.",
     description: "Herramienta educativa para llevar el control de deberes, asignaturas y material de clase en un solo lugar.",
     features: ["Agenda de tareas", "Horario de asignaturas", "Recordatorios", "Uso sencillo para estudiantes"],
   }),
   pub({
-    slug: "alfil-rompeplatos", name: "Alfil Rompeplatos", category: "Juegos de mesa", group: "Juegos", icon: iAlfil.url,
+    slug: "alfil-rompeplatos", name: "Alfil Rompeplatos", category: "Juegos de mesa", group: "Juegos", icon: iAlfil,
     tagline: "Rompe platos con las diagonales del alfil.",
     description: "Juego casual en el que mueves el alfil en diagonal para romper platos y encadenar combos.",
     features: ["Movimiento real del alfil", "Combos y puntuación", "Niveles cortos", "Ideal para aprender ajedrez"],
   }),
   pub({
-    slug: "peon-arcade", name: "Peón Arcade", category: "Juegos de mesa", group: "Juegos", icon: iPeon.url,
+    slug: "peon-arcade", name: "Peón Arcade", category: "Juegos de mesa", group: "Juegos", icon: iPeon,
     tagline: "El peón como nunca lo has jugado.",
     description: "Arcade minimalista en el que guías al peón por el tablero hasta coronar evitando las piezas rivales.",
     features: ["Controles sencillos", "Objetivo: coronar", "Puntuaciones", "Diseño minimalista"],
   }),
   pub({
-    slug: "interclubs26-primitiva-xativa", name: "Interclubs26 Primitiva-Xàtiva", category: "Deportes", group: "Deportes/Ajedrez", icon: iPrimitiva.url,
+    slug: "interclubs26-primitiva-xativa", name: "Interclubs26 Primitiva-Xàtiva", category: "Deportes", group: "Deportes/Ajedrez", icon: iPrimitiva,
     tagline: "La temporada 2026 del Club Ajedrez La Primitiva Xàtiva.",
     description: "Consulta equipos, calendario y resultados del Club de Ajedrez La Primitiva de Xàtiva en el Interclubs 2026.",
     features: ["Equipos y jugadores", "Calendario de encuentros", "Resultados", "Noticias del club"],
   }),
   pub({
-    slug: "ajedrez-xativa", name: "Ajedrez Xàtiva", category: "Deportes", group: "Deportes/Ajedrez", icon: iXativa.url,
+    slug: "ajedrez-xativa", name: "Ajedrez Xàtiva", category: "Deportes", group: "Deportes/Ajedrez", icon: iXativa,
     tagline: "Toda la actividad ajedrecística de Xàtiva.",
     description: "Información de torneos, actividades y novedades del ajedrez en Xàtiva.",
     features: ["Torneos y eventos", "Clasificaciones", "Avisos y novedades", "Contacto con el club"],
   }),
   pub({
-    slug: "lector-codigo-barras", name: "Lector código de barras", category: "Compras", group: "Utilidades", icon: iBarras.url,
+    slug: "lector-codigo-barras", name: "Lector código de barras", category: "Compras", group: "Utilidades", icon: iBarras,
     tagline: "Escanea códigos de barras al instante.",
     description: "Utilidad para escanear códigos de barras con la cámara y consultar o guardar los productos escaneados.",
     features: ["Escaneo rápido con cámara", "Historial de escaneos", "Compartir resultados", "Ligera y sin complicaciones"],
     requirements: ["Android 5.0 o superior", "Cámara"],
   }),
   pub({
-    slug: "pgn-scribe", video: "https://www.youtube.com/embed/D8qSe4i5Y-4", name: "PGN Scribe", category: "Deportes", group: "Deportes/Ajedrez", icon: iPgn.url,
+    slug: "pgn-scribe", video: "https://www.youtube.com/embed/D8qSe4i5Y-4", name: "PGN Scribe", category: "Deportes", group: "Deportes/Ajedrez", icon: iPgn,
     tagline: "Anota tus partidas de ajedrez en formato PGN.",
     description: "Planilla digital para registrar partidas, exportarlas en PGN y analizarlas después.",
     features: ["Anotación jugada a jugada", "Exportación PGN", "Archivo de partidas", "Compartir partidas"],
   }),
   pub({
-    slug: "trivial-chess", name: "Trivial Chess: Camino a la Maestría", category: "Juegos de mesa", group: "Juegos", icon: iTrivial.url,
+    slug: "trivial-chess", name: "Trivial Chess: Camino a la Maestría", category: "Juegos de mesa", group: "Juegos", icon: iTrivial,
     tagline: "Preguntas de ajedrez para llegar a Maestro.",
     description: "Juego de preguntas sobre historia, reglas, jugadores y aperturas de ajedrez con progresión por niveles.",
     features: ["Cientos de preguntas", "Categorías temáticas", "Progresión hasta la maestría", "Diversión para todas las edades"],
   }),
   pub({
-    slug: "torneo-masnou", name: "Torneo Masnou by SC", category: "Deportes", group: "Deportes/Ajedrez", icon: iMasnou.url,
+    slug: "torneo-masnou", name: "Torneo Masnou by SC", category: "Deportes", group: "Deportes/Ajedrez", icon: iMasnou,
     tagline: "App oficial del torneo de ajedrez de El Masnou.",
     description: "Emparejamientos, clasificaciones e información práctica del torneo de ajedrez de El Masnou.",
     features: ["Emparejamientos por ronda", "Clasificación en vivo", "Información del torneo", "Avisos a jugadores"],
   }),
   pub({
-    slug: "sazon-recetario", video: "https://www.youtube.com/embed/4G5DDk5QHbE", name: "Sazón: tu recetario con IA", category: "Comer y beber", group: "Utilidades", icon: iSazon.url,
+    slug: "sazon-recetario", video: "https://www.youtube.com/embed/4G5DDk5QHbE", name: "Sazón: tu recetario con IA", category: "Comer y beber", group: "Utilidades", icon: iSazon,
     tagline: "Tu recetario personal con ayuda de la IA.",
     description: "Guarda tus recetas y genera nuevas ideas de cocina con inteligencia artificial a partir de los ingredientes que tienes.",
     features: ["Recetario personal", "Ideas de recetas con IA", "Búsqueda por ingredientes", "Lista de la compra"],
   }),
   pub({
-    slug: "cromos-ajedrez", video: "https://www.youtube.com/embed/aySkQGEywz4", name: "Cromos de Ajedrez", category: "Deportes", group: "Deportes/Ajedrez", icon: iCromos.url,
+    slug: "cromos-ajedrez", video: "https://www.youtube.com/embed/aySkQGEywz4", name: "Cromos de Ajedrez", category: "Deportes", group: "Deportes/Ajedrez", icon: iCromos,
     tagline: "Colecciona cromos de piezas y jugadores.",
     description: "Colecciona, intercambia y completa álbumes de cromos de ajedrez con códigos QR.",
     features: ["Álbumes coleccionables", "Cromos con QR", "Intercambio", "Diseño premium"],
@@ -159,9 +168,9 @@ export const APPS: AppInfo[] = [
     description: "Un puzzle arcade en el que guías al caballo con su salto en L por mundos llenos de trampas: el suelo es lava, salta de mueble en mueble y recoge las gemas.",
     features: ["Dificultad progresiva", "Movimiento real del caballo", "Puntuaciones y récords", "Estética neón"],
     requirements: ["Android 7.0 o superior", "Juego sin conexión"],
-    icon: krIcon.url,
-    cover: krCover.url,
-    screenshots: [krPlay.url],
+    icon: krIcon,
+    cover: krCover,
+    screenshots: [krPlay],
   },
   {
     slug: "ajedrez-alternativo", name: "Ajedrez Alternativo", category: "Estrategia · Tablero", group: "Juegos", status: "soon",
@@ -169,7 +178,7 @@ export const APPS: AppInfo[] = [
     description: "Redescubre el ajedrez con tableros, reglas y modos alternativos para mentes estratégicas.",
     requirements: ["Android 7.0 o superior"],
     features: ["Come-come: pierde todas tus piezas para ganar", "Correlativo: encadena jugadas", "Azar: los dados deciden", "Renacer: cada pieza tiene otra oportunidad"],
-    screenshots: [aaBoard.url],
+    screenshots: [aaBoard],
   },
   {
     slug: "dama-rush", name: "Dama Rush", category: "Arcade · Ajedrez", group: "Juegos", status: "published",
@@ -178,8 +187,34 @@ export const APPS: AppInfo[] = [
     description: "Domina la pieza más poderosa del tablero: filas, columnas y diagonales sin límite, capturas en combo, dobles amenazas, clavadas y defensa por oleadas.",
     features: ["Niveles arcade", "Colecciona joyas", "Desbloquea mundos", "Lecciones de movimiento de la dama"],
     requirements: ["Android 8.0 o superior"],
-    cover: drCover.url,
-    screenshots: [drHome.url, drPlay.url],
+    cover: drCover,
+    screenshots: [drHome, drPlay],
+  },
+  {
+    slug: "dvd-retro-studio",
+    name: "DVD Retro Studio",
+    category: "Reproductores y editores de vídeo",
+    group: "Herramientas",
+    status: "soon",
+    webUrl: "https://dvd-retro-studio.vercel.app/",
+    video: "/videos/dvd-retro-studio-demo.webm",
+    tagline: "Convierte tus vídeos y recuerdos en un DVD interactivo o cinta VHS.",
+    description:
+      "Creador y estudio multimedia retro con 7 menús animados en tiempo real (DVD clásico, VHS años 90, Neón 80s, Blu-ray cristal, Cine 35mm, Retro Consolas y Galaxia), pases de fotos con música, reproductor DVD con capítulos, estudio multipista con selector multicámara, PiP pantalla+cámara y captura VHS por USB.",
+    features: [
+      "7 diseños de menú DVD/VHS con botones interactivos y vista previa en vivo",
+      "Estudio de grabación multicámara, PiP pantalla+cámara y captura VHS por USB",
+      "Editor de títulos, capítulos, subtítulos, audio multipista y pases de fotos",
+      "Efectos CRT, scanlines, tracking VHS y exportación local 100 % privada",
+    ],
+    requirements: [
+      "Android 8.0 o superior / Navegador moderno (PWA)",
+      "Cámara, micrófono o capturadora USB opcionales para el Estudio",
+      "Almacenamiento local en el dispositivo",
+    ],
+    icon: iDvd,
+    cover: dvdCover,
+    screenshots: [dvdShot1, dvdShot2, dvdShot3, dvdShot4, dvdShot5],
   },
 ];
 
