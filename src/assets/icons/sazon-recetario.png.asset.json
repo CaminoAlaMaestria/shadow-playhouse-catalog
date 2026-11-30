@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "48bd6c1a-099a-4ec5-b78e-4304d4dd1960",
-  "project_id": "35c2f8b5-3bbc-4168-9777-0631cc1175de",
-  "url": "/__l5e/assets-v1/48bd6c1a-099a-4ec5-b78e-4304d4dd1960/sazon-recetario-icon.png",
-  "r2_key": "a/v1/35c2f8b5-3bbc-4168-9777-0631cc1175de/48bd6c1a-099a-4ec5-b78e-4304d4dd1960/sazon-recetario-icon.png",
-  "original_filename": "sazon-recetario-icon.png",
-  "size": 40087,
   "content_type": "image/png",
-  "created_at": "2026-11-07T00:49:15Z"
+  "created_at": "2026-11-07T00:49:15Z",
+  "original_filename": "sazon-recetario-icon.png",
+  "project_id": "269081a8-55ff-43c9-9a12-67b3db50d337",
+  "r2_key": "a/v1/269081a8-55ff-43c9-9a12-67b3db50d337/48bd6c1a-099a-4ec5-b78e-4304d4dd1960/sazon-recetario-icon.png",
+  "size": 40087,
+  "url": "/__l5e/assets-v1/48bd6c1a-099a-4ec5-b78e-4304d4dd1960/sazon-recetario-icon.png",
+  "version": 1
 }

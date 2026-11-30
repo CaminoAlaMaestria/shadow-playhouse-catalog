@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "714491f0-81af-45c6-b22c-39aaf41cf965",
-  "project_id": "35c2f8b5-3bbc-4168-9777-0631cc1175de",
-  "url": "/__l5e/assets-v1/714491f0-81af-45c6-b22c-39aaf41cf965/dama-rush-gameplay.png",
-  "r2_key": "a/v1/35c2f8b5-3bbc-4168-9777-0631cc1175de/714491f0-81af-45c6-b22c-39aaf41cf965/dama-rush-gameplay.png",
-  "original_filename": "dama-rush-gameplay.png",
-  "size": 142569,
   "content_type": "image/png",
-  "created_at": "2026-11-08T08:17:18Z"
+  "created_at": "2026-11-08T08:17:18Z",
+  "original_filename": "dama-rush-gameplay.png",
+  "project_id": "269081a8-55ff-43c9-9a12-67b3db50d337",
+  "r2_key": "a/v1/269081a8-55ff-43c9-9a12-67b3db50d337/714491f0-81af-45c6-b22c-39aaf41cf965/dama-rush-gameplay.png",
+  "size": 142569,
+  "url": "/__l5e/assets-v1/714491f0-81af-45c6-b22c-39aaf41cf965/dama-rush-gameplay.png",
+  "version": 1
 }

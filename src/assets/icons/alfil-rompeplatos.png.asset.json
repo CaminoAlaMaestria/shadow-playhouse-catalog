@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "1e2c21ca-71d8-4999-87c3-e452b69732df",
-  "project_id": "35c2f8b5-3bbc-4168-9777-0631cc1175de",
-  "url": "/__l5e/assets-v1/1e2c21ca-71d8-4999-87c3-e452b69732df/alfil-rompeplatos-icon.png",
-  "r2_key": "a/v1/35c2f8b5-3bbc-4168-9777-0631cc1175de/1e2c21ca-71d8-4999-87c3-e452b69732df/alfil-rompeplatos-icon.png",
-  "original_filename": "alfil-rompeplatos-icon.png",
-  "size": 36057,
   "content_type": "image/png",
-  "created_at": "2026-11-07T00:49:06Z"
+  "created_at": "2026-11-07T00:49:06Z",
+  "original_filename": "alfil-rompeplatos-icon.png",
+  "project_id": "269081a8-55ff-43c9-9a12-67b3db50d337",
+  "r2_key": "a/v1/269081a8-55ff-43c9-9a12-67b3db50d337/1e2c21ca-71d8-4999-87c3-e452b69732df/alfil-rompeplatos-icon.png",
+  "size": 36057,
+  "url": "/__l5e/assets-v1/1e2c21ca-71d8-4999-87c3-e452b69732df/alfil-rompeplatos-icon.png",
+  "version": 1
 }
