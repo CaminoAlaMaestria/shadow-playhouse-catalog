@@ -29,4 +29,10 @@ describe("App routing", () => {
     expect(router.matchRoutes("/privacidad/dvd-retro-studio").at(-1)?.routeId).not.toBe(rootRouteId);
     expect(router.matchRoutes("/terminos/dvd-retro-studio").at(-1)?.routeId).not.toBe(rootRouteId);
   });
+  it("ensures every published app has an icon", () => {
+    const published = APPS.filter((a) => a.status === "published");
+    for (const app of published) {
+      expect(app.icon, `${app.slug} missing icon`).toBeTruthy();
+    }
+  });
 });

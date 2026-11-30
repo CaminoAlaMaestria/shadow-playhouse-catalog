@@ -26,6 +26,7 @@ import iTrivial from "@/assets/icons/trivial-chess.png";
 import iMasnou from "@/assets/icons/torneo-masnou.png";
 import iSazon from "@/assets/icons/sazon-recetario.png";
 import iCromos from "@/assets/icons/cromos-ajedrez.png";
+import iDama from "@/assets/icons/dama-rush.png";
 import iDvd from "@/assets/icons/dvd-retro-studio.png";
 
 export const CONTACT_EMAIL = "shadow_codes@hotmail.com";
@@ -187,6 +188,7 @@ export const APPS: AppInfo[] = [
     description: "Domina la pieza más poderosa del tablero: filas, columnas y diagonales sin límite, capturas en combo, dobles amenazas, clavadas y defensa por oleadas.",
     features: ["Niveles arcade", "Colecciona joyas", "Desbloquea mundos", "Lecciones de movimiento de la dama"],
     requirements: ["Android 8.0 o superior"],
+    icon: iDama,
     cover: drCover,
     screenshots: [drHome, drPlay],
   },
