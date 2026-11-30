@@ -172,7 +172,8 @@ export const APPS: AppInfo[] = [
     screenshots: [aaBoard.url],
   },
   {
-    slug: "dama-rush", name: "Dama Rush", category: "Arcade · Ajedrez", group: "Juegos", status: "soon",
+    slug: "dama-rush", name: "Dama Rush", category: "Arcade · Ajedrez", group: "Juegos", status: "published",
+    playUrl: "https://play.google.com/store/apps/details?id=app.lovable.queen_of_gems.twa",
     tagline: "Arcade de la Dama de ajedrez. Piensa, desliza, conquista.",
     description: "Domina la pieza más poderosa del tablero: filas, columnas y diagonales sin límite, capturas en combo, dobles amenazas, clavadas y defensa por oleadas.",
     features: ["Niveles arcade", "Colecciona joyas", "Desbloquea mundos", "Lecciones de movimiento de la dama"],
