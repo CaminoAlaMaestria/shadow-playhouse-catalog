@@ -197,7 +197,8 @@ export const APPS: AppInfo[] = [
     name: "DVD Retro Studio",
     category: "Reproductores y editores de vídeo",
     group: "Herramientas",
-    status: "soon",
+    status: "published",
+    playUrl: "https://play.google.com/store/apps/details?id=app.vercel.dvd_retro_studio.twa",
     video: "/videos/dvd-retro-studio-demo.webm",
     tagline: "Convierte tus vídeos y recuerdos en un DVD interactivo o cinta VHS.",
     description:
