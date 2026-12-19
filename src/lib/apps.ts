@@ -37,7 +37,7 @@ export const INSTAGRAM_URL = "https://www.instagram.com/shadow_codes.estudio/";
 export const INSTAGRAM_HANDLE = "@shadow_codes.estudio";
 export const PUBLISHER_URL = "https://play.google.com/store/search?q=pub%3AShadow_codes%20x%20LCC&c=apps";
 
-export const FILTERS = ["Todas", "Juegos", "Deportes/Ajedrez", "Herramientas", "Utilidades"] as const;
+export const FILTERS = ["Utilidades", "Herramientas", "Juegos", "Todas"] as const;
 export type Filter = (typeof FILTERS)[number];
 
 export type AppInfo = {
@@ -85,7 +85,7 @@ export const APPS: AppInfo[] = [
     features: ["Gestión de plantilla y alineaciones", "Temporada completa de Interclubs", "Progresión del club", "Estética ilustrada"],
   }),
   pub({
-    slug: "interclubs-facv", name: "Interclubs FACV", category: "Deportes", group: "Deportes/Ajedrez", icon: iFacv,
+    slug: "interclubs-facv", name: "Interclubs FACV", category: "Utilidades", group: "Utilidades", icon: iFacv,
     tagline: "Resultados, clubes y sedes de la federación en tu bolsillo.",
     description: "App oficial para consultar resultados de las jornadas Interclubs, información de clubes participantes y sedes de la federación.",
     features: ["Resultados por jornada y categoría", "Directorio de clubes", "Sedes con acceso al mapa", "Interfaz rápida y ligera"],
@@ -99,7 +99,7 @@ export const APPS: AppInfo[] = [
     features: ["Partidas rápidas", "Dificultad creciente", "Récords de puntuación", "Estética neón"],
   }),
   pub({
-    slug: "mochila-digital", name: "Mochila Digital", category: "Educación", group: "Herramientas", icon: iMochila,
+    slug: "mochila-digital", name: "Mochila Digital", category: "Educación", group: "Utilidades", icon: iMochila,
     tagline: "Organiza tareas, horarios y material escolar.",
     description: "Herramienta educativa para llevar el control de deberes, asignaturas y material de clase en un solo lugar.",
     features: ["Agenda de tareas", "Horario de asignaturas", "Recordatorios", "Uso sencillo para estudiantes"],
@@ -117,26 +117,26 @@ export const APPS: AppInfo[] = [
     features: ["Controles sencillos", "Objetivo: coronar", "Puntuaciones", "Diseño minimalista"],
   }),
   pub({
-    slug: "interclubs26-primitiva-xativa", name: "Interclubs26 Primitiva-Xàtiva", category: "Deportes", group: "Deportes/Ajedrez", icon: iPrimitiva,
+    slug: "interclubs26-primitiva-xativa", name: "Interclubs26 Primitiva-Xàtiva", category: "Utilidades", group: "Utilidades", icon: iPrimitiva,
     tagline: "La temporada 2026 del Club Ajedrez La Primitiva Xàtiva.",
     description: "Consulta equipos, calendario y resultados del Club de Ajedrez La Primitiva de Xàtiva en el Interclubs 2026.",
     features: ["Equipos y jugadores", "Calendario de encuentros", "Resultados", "Noticias del club"],
   }),
   pub({
-    slug: "ajedrez-xativa", name: "Ajedrez Xàtiva", category: "Deportes", group: "Deportes/Ajedrez", icon: iXativa,
+    slug: "ajedrez-xativa", name: "Ajedrez Xàtiva", category: "Utilidades", group: "Utilidades", icon: iXativa,
     tagline: "Toda la actividad ajedrecística de Xàtiva.",
     description: "Información de torneos, actividades y novedades del ajedrez en Xàtiva.",
     features: ["Torneos y eventos", "Clasificaciones", "Avisos y novedades", "Contacto con el club"],
   }),
   pub({
-    slug: "lector-codigo-barras", name: "Lector código de barras", category: "Compras", group: "Utilidades", icon: iBarras,
+    slug: "lector-codigo-barras", name: "Lector código de barras", category: "Compras", group: "Herramientas", icon: iBarras,
     tagline: "Escanea códigos de barras al instante.",
     description: "Utilidad para escanear códigos de barras con la cámara y consultar o guardar los productos escaneados.",
     features: ["Escaneo rápido con cámara", "Historial de escaneos", "Compartir resultados", "Ligera y sin complicaciones"],
     requirements: ["Android 5.0 o superior", "Cámara"],
   }),
   pub({
-    slug: "pgn-scribe", video: "https://www.youtube.com/embed/D8qSe4i5Y-4", name: "PGN Scribe", category: "Deportes", group: "Deportes/Ajedrez", icon: iPgn,
+    slug: "pgn-scribe", video: "https://www.youtube.com/embed/D8qSe4i5Y-4", name: "PGN Scribe", category: "Herramientas", group: "Herramientas", icon: iPgn,
     tagline: "Anota tus partidas de ajedrez en formato PGN.",
     description: "Planilla digital para registrar partidas, exportarlas en PGN y analizarlas después.",
     features: ["Anotación jugada a jugada", "Exportación PGN", "Archivo de partidas", "Compartir partidas"],
@@ -148,7 +148,7 @@ export const APPS: AppInfo[] = [
     features: ["Cientos de preguntas", "Categorías temáticas", "Progresión hasta la maestría", "Diversión para todas las edades"],
   }),
   pub({
-    slug: "torneo-masnou", name: "Torneo Masnou by SC", category: "Deportes", group: "Deportes/Ajedrez", icon: iMasnou,
+    slug: "torneo-masnou", name: "Torneo Masnou by SC", category: "Herramientas", group: "Herramientas", icon: iMasnou,
     tagline: "App oficial del torneo de ajedrez de El Masnou.",
     description: "Emparejamientos, clasificaciones e información práctica del torneo de ajedrez de El Masnou.",
     features: ["Emparejamientos por ronda", "Clasificación en vivo", "Información del torneo", "Avisos a jugadores"],
@@ -160,7 +160,7 @@ export const APPS: AppInfo[] = [
     features: ["Recetario personal", "Ideas de recetas con IA", "Búsqueda por ingredientes", "Lista de la compra"],
   }),
   pub({
-    slug: "cromos-ajedrez", video: "https://www.youtube.com/embed/aySkQGEywz4", name: "Cromos de Ajedrez", category: "Deportes", group: "Deportes/Ajedrez", icon: iCromos,
+    slug: "cromos-ajedrez", video: "https://www.youtube.com/embed/aySkQGEywz4", name: "Cromos de Ajedrez", category: "Utilidades", group: "Utilidades", icon: iCromos,
     tagline: "Colecciona cromos de piezas y jugadores.",
     description: "Colecciona, intercambia y completa álbumes de cromos de ajedrez con códigos QR.",
     features: ["Álbumes coleccionables", "Cromos con QR", "Intercambio", "Diseño premium"],
@@ -177,7 +177,7 @@ export const APPS: AppInfo[] = [
     screenshots: [krPlay],
   },
   {
-    slug: "ajedrez-alternativo", name: "Ajedrez Alternativo", category: "Estrategia · Tablero", group: "Juegos", status: "soon",
+    slug: "ajedrez-alternativo", name: "Evolution Chess", category: "Estrategia · Tablero", group: "Juegos", status: "soon",
     tagline: "Variantes y nuevas formas de jugar al ajedrez.",
     description: "Redescubre el ajedrez con tableros, reglas y modos alternativos para mentes estratégicas.",
     requirements: ["Android 7.0 o superior"],
@@ -199,7 +199,7 @@ export const APPS: AppInfo[] = [
     slug: "dvd-retro-studio",
     name: "DVD Retro Studio",
     category: "Reproductores y editores de vídeo",
-    group: "Herramientas",
+    group: "Utilidades",
     status: "published",
     playUrl: "https://play.google.com/store/apps/details?id=app.vercel.dvd_retro_studio.twa",
     video: "/videos/dvd-retro-studio-demo.webm",
@@ -222,7 +222,7 @@ export const APPS: AppInfo[] = [
     screenshots: [dvdShot1, dvdShot2, dvdShot3, dvdShot4, dvdShot5],
   },
   {
-    slug: "interclubs-xativa-2027", name: "Interclubs Xàtiva 2027", category: "Deportes", group: "Deportes/Ajedrez", status: "soon",
+    slug: "interclubs-xativa-2027", name: "Interclubs Xàtiva 2027", category: "Utilidades", group: "Utilidades", status: "soon",
     tagline: "Orden de fuerza, sedes, ranking y rivales del Interclubs de ajedrez 2027.",
     description: "Esta app reúne la información del Interclubs de ajedrez 2027 para jugadores, delegados y familias, sin necesidad de registrarse. Consulta el orden de fuerza y el reglamento, las sedes de juego, el ranking y los resultados, conoce a tus rivales con Chess Stalker y revisa los grupos y categorías con ascensos y descensos.",
     features: ["Orden de fuerza, ELO y reglamento", "Sedes de juego, calendario y fechas clave", "Ranking y resultados, con accesos a FACV y FIDE", "Rivales y Chess Stalker: orden de fuerzas, ELO y partidas", "Grupos y categorías con ascensos y descensos", "Diario con las últimas noticias", "Sin registro, con política de privacidad clara"],

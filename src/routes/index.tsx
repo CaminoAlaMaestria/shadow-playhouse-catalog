@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const [filter, setFilter] = useState<Filter>("Todas");
+  const [filter, setFilter] = useState<Filter>("Utilidades");
   const published = APPS.filter((a) => a.status === "published" && (filter === "Todas" || a.group === filter));
   const soon = APPS.filter((a) => a.status === "soon");
   return (
@@ -40,7 +40,7 @@ function Index() {
           </div>
           <div className="relative mx-auto flex w-full max-w-sm justify-center">
             <Phone src={getApp("knights-leap")!.screenshots[0]!} alt="Knight Rush" className="w-40 -rotate-6 translate-y-6 opacity-80 md:w-44" />
-            <Phone src={getApp("ajedrez-alternativo")!.screenshots[0]!} alt="Ajedrez Alternativo" className="z-10 -mx-8 w-48 md:w-52" />
+            <Phone src={getApp("ajedrez-alternativo")!.screenshots[0]!} alt="Evolution Chess" className="z-10 -mx-8 w-48 md:w-52" />
             <Phone src={getApp("dama-rush")!.screenshots[1]!} alt="Dama Rush" className="w-40 rotate-6 translate-y-6 opacity-80 md:w-44" />
           </div>
         </div>
