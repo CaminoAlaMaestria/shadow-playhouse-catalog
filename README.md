@@ -7,7 +7,7 @@ La web debe servir como portal oficial para presentar las aplicaciones del desar
 Estructura y funcionalidades:
 1. Cabecera (Header):
    - Logo oficial de Shadow Codes (usar la imagen adjunta).
-   - Enlace a Instagram (@shadow_codes.estudio) y correo de contacto (shadow_codes@hotmail.com).
+   - Enlace a Instagram (@shadow_codes.estudio) y correo de contacto (shadow.codes.estudio@gmail.com).
 
 2. Sección Hero:
    - Presentación de Shadow Codes como estudio de desarrollo independiente de aplicaciones y videojuegos móviles para Android.

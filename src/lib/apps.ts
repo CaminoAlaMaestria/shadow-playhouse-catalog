@@ -32,7 +32,7 @@ const ic27Icon = "https://interclubs-xativa-2027.vercel.app/assets/assets/icon.3
 const ic27Cover = "https://interclubs-xativa-2027.vercel.app/assets/assets/piezas.9fd74e493b3d649a2cf0a6bd1ddb8340.jpg";
 const ic27Shot2 = "https://interclubs-xativa-2027.vercel.app/assets/assets/vitrina.00110a39f521e4ea3db9cef665e849f2.jpg";
 
-export const CONTACT_EMAIL = "shadow_codes@hotmail.com";
+export const CONTACT_EMAIL = "shadow.codes.estudio@gmail.com";
 export const INSTAGRAM_URL = "https://www.instagram.com/shadow_codes.estudio/";
 export const INSTAGRAM_HANDLE = "@shadow_codes.estudio";
 export const PUBLISHER_URL = "https://play.google.com/store/search?q=pub%3AShadow_codes%20x%20LCC&c=apps";
