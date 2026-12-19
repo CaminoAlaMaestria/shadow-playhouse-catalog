@@ -28,6 +28,9 @@ import iSazon from "@/assets/icons/sazon-recetario.png";
 import iCromos from "@/assets/icons/cromos-ajedrez.png";
 import iDama from "@/assets/icons/dama-rush.png";
 import iDvd from "@/assets/icons/dvd-retro-studio.png";
+const ic27Icon = "https://interclubs-xativa-2027.vercel.app/assets/assets/icon.3e092f1941010450830f2249f6dc7bbe.png";
+const ic27Cover = "https://interclubs-xativa-2027.vercel.app/assets/assets/piezas.9fd74e493b3d649a2cf0a6bd1ddb8340.jpg";
+const ic27Shot2 = "https://interclubs-xativa-2027.vercel.app/assets/assets/vitrina.00110a39f521e4ea3db9cef665e849f2.jpg";
 
 export const CONTACT_EMAIL = "shadow_codes@hotmail.com";
 export const INSTAGRAM_URL = "https://www.instagram.com/shadow_codes.estudio/";
@@ -218,6 +221,18 @@ export const APPS: AppInfo[] = [
     cover: dvdCover,
     screenshots: [dvdShot1, dvdShot2, dvdShot3, dvdShot4, dvdShot5],
   },
+  {
+    slug: "interclubs-xativa-2027", name: "Interclubs Xàtiva 2027", category: "Deportes", group: "Deportes/Ajedrez", status: "soon",
+    tagline: "Orden de fuerza, sedes, ranking y rivales del Interclubs de ajedrez 2027.",
+    description: "Esta app reúne la información del Interclubs de ajedrez 2027 para jugadores, delegados y familias, sin necesidad de registrarse. Consulta el orden de fuerza y el reglamento, las sedes de juego, el ranking y los resultados, conoce a tus rivales con Chess Stalker y revisa los grupos y categorías con ascensos y descensos.",
+    features: ["Orden de fuerza, ELO y reglamento", "Sedes de juego, calendario y fechas clave", "Ranking y resultados, con accesos a FACV y FIDE", "Rivales y Chess Stalker: orden de fuerzas, ELO y partidas", "Grupos y categorías con ascensos y descensos", "Diario con las últimas noticias", "Sin registro, con política de privacidad clara"],
+    requirements: ["Android 7.0 o superior", "Conexión a Internet recomendada"],
+    icon: ic27Icon,
+    cover: ic27Cover,
+    screenshots: [interclubs, ic27Cover, ic27Shot2],
+    webUrl: "https://interclubs-xativa-2027.vercel.app",
+  },
+
 ];
 
 export const getApp = (slug: string) => APPS.find((a) => a.slug === slug);
