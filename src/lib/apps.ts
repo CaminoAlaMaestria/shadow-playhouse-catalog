@@ -226,7 +226,7 @@ export const APPS: AppInfo[] = [
     tagline: "Orden de fuerza, sedes, ranking y rivales del Interclubs de ajedrez 2027.",
     description: "Esta app reúne la información del Interclubs de ajedrez 2027 para jugadores, delegados y familias, sin necesidad de registrarse. Consulta el orden de fuerza y el reglamento, las sedes de juego, el ranking y los resultados, conoce a tus rivales con Chess Stalker y revisa los grupos y categorías con ascensos y descensos.",
     features: ["Orden de fuerza, ELO y reglamento", "Sedes de juego, calendario y fechas clave", "Ranking y resultados, con accesos a FACV y FIDE", "Rivales y Chess Stalker: orden de fuerzas, ELO y partidas", "Grupos y categorías con ascensos y descensos", "Diario con las últimas noticias", "Sin registro, con política de privacidad clara"],
-    requirements: ["Android 7.0 o superior", "Conexión a Internet recomendada"],
+    requirements: ["Android 8.0 o superior", "Conexión a Internet recomendada"],
     icon: ic27Icon,
     cover: ic27Cover,
     screenshots: [interclubs, ic27Cover, ic27Shot2],
