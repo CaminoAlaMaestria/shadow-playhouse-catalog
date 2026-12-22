@@ -47,6 +47,20 @@ const OWN_TERMS: Record<string, { updated: string; intro: string; sections: [str
       ["Disponibilidad y responsabilidad", "La App se ofrece «tal cual». Podemos actualizarla para corregirla o mejorarla, y no garantizamos que funcione sin errores ni interrupciones ni que las webs enlazadas estén disponibles. Nada de lo anterior limita los derechos que la ley te reconoce como consumidor."],
     ],
   },
+  "lector-codigo-barras": {
+    updated: "22 de diciembre de 2026",
+    intro: "Estos términos regulan el uso de «Lector código de barras» (la «App»), una herramienta independiente publicada por Shadow Codes para escanear y guardar en tu dispositivo los códigos de los bonos de comercio de L'Alcúdia de Crespins. Al instalar o usar la App aceptas estos términos.",
+    sections: [
+      ["Aplicación no oficial", "La App no es una aplicación oficial: no representa al Ayuntamiento de L'Alcúdia de Crespins, a Caixa Ontinyent ni a ninguna entidad pública, y no cuenta con su patrocinio ni vinculación. Para la información municipal oficial consulta la sede electrónica (acrespins.sede.dival.es)."],
+      ["Qué hace la App", "Te ayuda a escanear, organizar y tener a mano tus bonos. No emite bonos, no cobra dinero ni realiza trámites. Los bonos se compran y validan oficialmente en bonocomercioalcudia.com."],
+      ["Comercios", "Cada comercio es responsable de introducir los vales en la web oficial y de presentar la factura en la sede electrónica."],
+      ["Licencia de uso", "Shadow Codes te concede una licencia personal, limitada, no exclusiva e intransferible para usar la App, en Android o en el navegador, como particular o como comercio."],
+      ["Precio y publicidad", "La App es gratuita, sin compras dentro de la app ni publicidad."],
+      ["Datos en tu dispositivo", "Los códigos, las fotos y los datos que añadas se guardan en tu dispositivo. Si los borras o desinstalas la App, no podemos recuperarlos. Protege el dispositivo y conserva tus justificantes originales."],
+      ["Usos no permitidos", "Usa solo bonos, documentos y datos que sean tuyos o para los que tengas autorización. No está permitido duplicar o falsificar bonos, ni copiar, redistribuir, vender, descompilar o aplicar ingeniería inversa a la App, salvo en lo que permita la ley."],
+      ["Disponibilidad y responsabilidad", "La App se ofrece «tal cual». Shadow Codes no se hace responsable de bonos perdidos, duplicados o rechazados, ni de la disponibilidad de las webs externas. Nada de lo anterior limita los derechos que la ley te reconoce como consumidor."],
+    ],
+  },
 };
 
 export const Route = createFileRoute("/terminos_/$slug")({
@@ -115,3 +129,4 @@ function AppTerms() {
     </LegalPage>
   );
 }
+
