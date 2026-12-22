@@ -1,7 +1,24 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { Fragment } from "react";
 import { ArrowLeft } from "lucide-react";
 import { getApp, CONTACT_EMAIL } from "@/lib/apps";
 import { LegalPage } from "@/components/site";
+
+/** Apps con términos propios. Las demás siguen con la plantilla general. */
+const OWN_TERMS: Record<string, { updated: string; intro: string; sections: [string, string][] }> = {
+  "dama-rush": {
+    updated: "22 de diciembre de 2026",
+    intro: "Estos términos regulan el uso de «Dama Rush» (la «App»), un juego arcade protagonizado por la dama de ajedrez y publicado por Shadow Codes. Al instalar o usar la App aceptas estos términos.",
+    sections: [
+      ["Licencia de uso", "Shadow Codes te concede una licencia personal, limitada, no exclusiva e intransferible para usar la App, en Android o en la web, con fines personales y educativos."],
+      ["Precio y publicidad", "La App es gratuita, sin compras con dinero real ni publicidad."],
+      ["Códigos QR de recompensa", "Cada nivel superado genera un código QR con una mejora para la dama, que puedes usar en Chess Club Manager. Los códigos no tienen valor económico y no pueden venderse ni cambiarse por dinero."],
+      ["Usos no permitidos", "No está permitido copiar, redistribuir, vender, descompilar ni aplicar ingeniería inversa a la App, salvo en lo que permita la ley, ni usarla para actividades ilícitas o para alterar su funcionamiento."],
+      ["Propiedad intelectual", "El código, el diseño, los gráficos y los textos propios de la App pertenecen a Shadow Codes o a sus licenciantes. Los componentes de terceros conservan sus propias licencias."],
+      ["Disponibilidad y responsabilidad", "La App se ofrece «tal cual». Podemos corregirla, cambiarla o retirar funciones, y no garantizamos que funcione sin errores ni interrupciones. Tu progreso se guarda en tu dispositivo y se pierde si borras los datos de la app o la desinstalas. Nada de lo anterior limita los derechos que la ley te reconoce como consumidor."],
+    ],
+  },
+};
 
 export const Route = createFileRoute("/terminos_/$slug")({
   loader: ({ params }) => {
@@ -21,6 +38,29 @@ export const Route = createFileRoute("/terminos_/$slug")({
 
 function AppTerms() {
   const app = getApp(Route.useLoaderData().slug)!;
+  const own = OWN_TERMS[app.slug];
+  if (own) {
+    const n = own.sections.length;
+    return (
+      <LegalPage title={`Términos del servicio — ${app.name}`}>
+        <p><Link to="/apps/$slug" params={{ slug: app.slug }} className="inline-flex items-center gap-1"><ArrowLeft className="h-4 w-4" />Ver ficha de {app.name}</Link></p>
+        <p>Última actualización: {own.updated}</p>
+        <p>{own.intro}</p>
+        {own.sections.map(([title, text], i) => (
+          <Fragment key={title}>
+            <h2>{`${i + 1}. ${title}`}</h2>
+            <p>{text}</p>
+          </Fragment>
+        ))}
+        <h2>{`${n + 1}. Privacidad`}</h2>
+        <p>El tratamiento de tus datos se describe en la <Link to="/privacidad/$slug" params={{ slug: app.slug }}>política de privacidad de {app.name}</Link>.</p>
+        <h2>{`${n + 2}. Cambios y legislación`}</h2>
+        <p>Podemos actualizar estos términos; la versión vigente estará siempre en esta página. Se rigen por la legislación española.</p>
+        <h2>{`${n + 3}. Contacto`}</h2>
+        <p>Shadow Codes — <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+      </LegalPage>
+    );
+  }
   return (
     <LegalPage title={`Términos del servicio — ${app.name}`}>
       <p><Link to="/apps/$slug" params={{ slug: app.slug }} className="inline-flex items-center gap-1"><ArrowLeft className="h-4 w-4" />Ver ficha de {app.name}</Link></p>
