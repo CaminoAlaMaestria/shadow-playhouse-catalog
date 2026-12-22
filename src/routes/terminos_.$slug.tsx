@@ -32,6 +32,21 @@ const OWN_TERMS: Record<string, { updated: string; intro: string; sections: [str
       ["Disponibilidad y responsabilidad", "La App se ofrece «tal cual». Podemos actualizarla para corregirla o mejorarla, y no garantizamos que funcione sin errores ni interrupciones. Nada de lo anterior limita los derechos que la ley te reconoce como consumidor."],
     ],
   },
+  "mochila-digital": {
+    updated: "22 de diciembre de 2026",
+    intro: "Estos términos regulan el uso de «Mochila Digital» (la «App»), una herramienta publicada por Shadow Codes para tener a mano los enlaces del colegio, instituto o universidad de cada alumno. Al instalar o usar la App aceptas estos términos.",
+    sections: [
+      ["Licencia de uso", "Shadow Codes te concede una licencia personal, limitada, no exclusiva e intransferible para usar la App, en Android o en el navegador."],
+      ["Precio y publicidad", "La App es gratuita, sin compras dentro de la app ni publicidad."],
+      ["Datos de alumnos", "La App está pensada para familias y personas autorizadas. Añade solo los datos necesarios y de alumnos para los que tengas autorización. Las fichas se guardan en tu dispositivo y quien tenga acceso a él puede verlas: protégelo y no guardes contraseñas, expedientes, información médica ni otros datos sensibles."],
+      ["Webs y enlaces externos", "La App organiza y abre los enlaces que tú añades. Cada web o plataforma pertenece a su titular y tiene sus propias condiciones y política de privacidad. Antes de escribir un usuario o una contraseña, comprueba que la dirección es la correcta."],
+      ["Aplicación no oficial", "Mochila Digital no es una app oficial de la Generalitat, de los centros educativos ni de las plataformas enlazadas, ni da acceso a expedientes oficiales."],
+      ["Tus fichas y el uso sin conexión", "Tus fichas están disponibles sin conexión, pero las webs externas necesitan internet. Si eliminas una ficha o borras los datos de la app o del navegador, no podemos recuperarla."],
+      ["Usos no permitidos", "No está permitido copiar, redistribuir, vender, descompilar ni aplicar ingeniería inversa a la App, salvo en lo que permita la ley, ni usarla para actividades ilícitas, para acceder a cuentas ajenas o para guardar datos de alumnos sin autorización."],
+      ["Propiedad intelectual", "El código, el diseño, los gráficos y los textos propios de la App pertenecen a Shadow Codes o a sus licenciantes. Los nombres, iconos y logotipos de los centros y webs enlazadas son de sus titulares."],
+      ["Disponibilidad y responsabilidad", "La App se ofrece «tal cual». Podemos actualizarla para corregirla o mejorarla, y no garantizamos que funcione sin errores ni interrupciones ni que las webs enlazadas estén disponibles. Nada de lo anterior limita los derechos que la ley te reconoce como consumidor."],
+    ],
+  },
 };
 
 export const Route = createFileRoute("/terminos_/$slug")({
