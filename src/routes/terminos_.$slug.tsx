@@ -18,6 +18,20 @@ const OWN_TERMS: Record<string, { updated: string; intro: string; sections: [str
       ["Disponibilidad y responsabilidad", "La App se ofrece «tal cual». Podemos corregirla, cambiarla o retirar funciones, y no garantizamos que funcione sin errores ni interrupciones. Tu progreso se guarda en tu dispositivo y se pierde si borras los datos de la app o la desinstalas. Nada de lo anterior limita los derechos que la ley te reconoce como consumidor."],
     ],
   },
+  "dvd-retro-studio": {
+    updated: "22 de diciembre de 2026",
+    intro: "Estos términos regulan el uso de «DVD Retro Studio» (la «App»), un estudio multimedia publicado por Shadow Codes para crear discos virtuales DVD/VHS, pases de fotos y grabaciones con efectos retro. Al instalar o usar la App aceptas estos términos.",
+    sections: [
+      ["Licencia de uso", "Shadow Codes te concede una licencia personal, limitada, no exclusiva e intransferible para usar la App, en Android o en el navegador."],
+      ["Precio y publicidad", "La app de Google Play es de pago: se paga una sola vez, sin suscripción, compras dentro de la app ni publicidad. El precio es el que muestra Google Play, y las compras y reembolsos se gestionan según sus condiciones."],
+      ["Tus archivos y creaciones", "Lo que importes, grabes o crees sigue siendo tuyo, y la App no lo sube a ningún servidor. Puedes compartir los vídeos, reproductores y paquetes que exportes."],
+      ["Derechos de autor y grabaciones", "Usa solo vídeos, fotos, música y cintas sobre los que tengas derechos o permiso. Si grabas a otras personas, pídeles antes su consentimiento. Eres responsable del contenido que crees y compartas."],
+      ["Copias de seguridad y compatibilidad", "Tus proyectos se guardan en tu dispositivo y se pierden si borras los datos de la app o la desinstalas: exporta una copia de lo que quieras conservar. Algunas funciones, como grabar la pantalla o capturar desde USB, dependen de tu dispositivo y pueden no estar disponibles."],
+      ["Usos no permitidos", "No está permitido copiar, redistribuir, vender, descompilar ni aplicar ingeniería inversa a la App, salvo en lo que permita la ley, ni usarla para actividades ilícitas o para alterar su funcionamiento."],
+      ["Propiedad intelectual", "El código, el diseño, los menús, los gráficos y los textos propios de la App pertenecen a Shadow Codes o a sus licenciantes. Los componentes de terceros conservan sus propias licencias."],
+      ["Disponibilidad y responsabilidad", "La App se ofrece «tal cual». Podemos actualizarla para corregirla o mejorarla, y no garantizamos que funcione sin errores ni interrupciones. Nada de lo anterior limita los derechos que la ley te reconoce como consumidor."],
+    ],
+  },
 };
 
 export const Route = createFileRoute("/terminos_/$slug")({
