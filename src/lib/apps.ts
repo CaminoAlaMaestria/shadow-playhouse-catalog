@@ -24,6 +24,11 @@ import axJugar from "@/assets/ajedrez-xativa-jugar.svg";
 import axClub from "@/assets/ajedrez-xativa-club.svg";
 import axPro from "@/assets/ajedrez-xativa-ajedrez-pro.svg";
 import axMov2 from "@/assets/ajedrez-xativa-movimientos-2.svg";
+import ic27Inicio from "@/assets/interclubs-27-inicio.svg";
+import ic27Mas from "@/assets/interclubs-27-mas.svg";
+import ic27Tablero from "@/assets/interclubs-27-tablero.svg";
+import ic27Grupos from "@/assets/interclubs-27-grupos.svg";
+import ic27Ranking from "@/assets/interclubs-27-ranking.svg";
 import iBarras from "@/assets/icons/lector-codigo-barras.png";
 import iPgn from "@/assets/icons/pgn-scribe.png";
 import iTrivial from "@/assets/icons/trivial-chess.png";
@@ -36,7 +41,6 @@ const axIcon = "https://ajedrez-xativa-app.vercel.app/icons/icon-512.png";
 const axCover = "https://ajedrez-xativa-app.vercel.app/assets/hero.jpg";
 const ic27Icon = "https://interclubs-xativa-2027.vercel.app/assets/assets/icon.3e092f1941010450830f2249f6dc7bbe.png";
 const ic27Cover = "https://interclubs-xativa-2027.vercel.app/assets/assets/piezas.9fd74e493b3d649a2cf0a6bd1ddb8340.jpg";
-const ic27Shot2 = "https://interclubs-xativa-2027.vercel.app/assets/assets/vitrina.00110a39f521e4ea3db9cef665e849f2.jpg";
 
 export const CONTACT_EMAIL = "shadow.codes.estudio@gmail.com";
 export const INSTAGRAM_URL = "https://www.instagram.com/shadow_codes.estudio/";
@@ -252,7 +256,7 @@ export const APPS: AppInfo[] = [
     requirements: ["Android 8.0 o superior", "Conexión a Internet recomendada"],
     icon: ic27Icon,
     cover: ic27Cover,
-    screenshots: [interclubs, ic27Cover, ic27Shot2],
+    screenshots: [ic27Inicio, ic27Mas, ic27Tablero, ic27Grupos, ic27Ranking],
     webUrl: "https://interclubs-xativa-2027.vercel.app",
   },
 
