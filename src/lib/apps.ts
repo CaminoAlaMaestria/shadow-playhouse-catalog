@@ -138,6 +138,7 @@ export const APPS: AppInfo[] = [
     description: "Noticias del club, redes sociales, retos para aprender a mover las piezas, tablero libre y los juegos Ajedrez Pro y Movimientos 2, también sin conexión. Instalable en iPhone y Android desde la web.",
     features: ["Noticias y redes del club", "Reto de movimientos de 14 niveles", "Tablero libre y Ajedrez Pro", "Movimientos 2 y juego sin conexión"],
     cover: axCover,
+    video: "/videos/ajedrez-xativa.webm.b64.txt",
     screenshots: [axInicio, axJugar, axPro, axMov2, axClub],
     webUrl: "https://ajedrez-xativa-app.vercel.app",
   }),
