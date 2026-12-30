@@ -19,7 +19,11 @@ import iMochila from "@/assets/icons/mochila-digital.png";
 import iAlfil from "@/assets/icons/alfil-rompeplatos.png";
 import iPeon from "@/assets/icons/peon-arcade.png";
 import iPrimitiva from "@/assets/icons/interclubs26-primitiva-xativa.png";
-import iXativa from "@/assets/icons/ajedrez-xativa.png";
+import axInicio from "@/assets/ajedrez-xativa-inicio.svg";
+import axJugar from "@/assets/ajedrez-xativa-jugar.svg";
+import axClub from "@/assets/ajedrez-xativa-club.svg";
+import axPro from "@/assets/ajedrez-xativa-ajedrez-pro.svg";
+import axMov2 from "@/assets/ajedrez-xativa-movimientos-2.svg";
 import iBarras from "@/assets/icons/lector-codigo-barras.png";
 import iPgn from "@/assets/icons/pgn-scribe.png";
 import iTrivial from "@/assets/icons/trivial-chess.png";
@@ -28,6 +32,8 @@ import iSazon from "@/assets/icons/sazon-recetario.png";
 import iCromos from "@/assets/icons/cromos-ajedrez.png";
 import iDama from "@/assets/icons/dama-rush.png";
 import iDvd from "@/assets/icons/dvd-retro-studio.png";
+const axIcon = "https://ajedrez-xativa-app.vercel.app/icons/icon-512.png";
+const axCover = "https://ajedrez-xativa-app.vercel.app/assets/hero.jpg";
 const ic27Icon = "https://interclubs-xativa-2027.vercel.app/assets/assets/icon.3e092f1941010450830f2249f6dc7bbe.png";
 const ic27Cover = "https://interclubs-xativa-2027.vercel.app/assets/assets/piezas.9fd74e493b3d649a2cf0a6bd1ddb8340.jpg";
 const ic27Shot2 = "https://interclubs-xativa-2027.vercel.app/assets/assets/vitrina.00110a39f521e4ea3db9cef665e849f2.jpg";
@@ -125,10 +131,13 @@ export const APPS: AppInfo[] = [
     screenshots: [],
   },
   pub({
-    slug: "ajedrez-xativa", name: "Ajedrez Xàtiva", category: "Utilidades", group: "Utilidades", icon: iXativa,
-    tagline: "Toda la actividad ajedrecística de Xàtiva.",
-    description: "Información de torneos, actividades y novedades del ajedrez en Xàtiva.",
-    features: ["Torneos y eventos", "Clasificaciones", "Avisos y novedades", "Contacto con el club"],
+    slug: "ajedrez-xativa", name: "Ajedrez Xàtiva", category: "Utilidades", group: "Utilidades", icon: axIcon,
+    tagline: "App oficial del Club Ajedrez La Primitiva Xàtiva.",
+    description: "Noticias del club, redes sociales, retos para aprender a mover las piezas, tablero libre y los juegos Ajedrez Pro y Movimientos 2, también sin conexión. Instalable en iPhone y Android desde la web.",
+    features: ["Noticias y redes del club", "Reto de movimientos de 14 niveles", "Tablero libre y Ajedrez Pro", "Movimientos 2 y juego sin conexión"],
+    cover: axCover,
+    screenshots: [axInicio, axJugar, axPro, axMov2, axClub],
+    webUrl: "https://ajedrez-xativa-app.vercel.app",
   }),
   pub({
     slug: "lector-codigo-barras", name: "Lector código de barras", category: "Compras", group: "Herramientas", icon: iBarras,
