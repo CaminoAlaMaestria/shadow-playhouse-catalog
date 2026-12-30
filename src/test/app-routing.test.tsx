@@ -29,9 +29,11 @@ describe("App routing", () => {
     expect(router.matchRoutes("/privacidad/dvd-retro-studio").at(-1)?.routeId).not.toBe(rootRouteId);
     expect(router.matchRoutes("/terminos/dvd-retro-studio").at(-1)?.routeId).not.toBe(rootRouteId);
   });
-  it("marks Interclubs 26 discontinued and Interclubs 2027 published", () => {
+  it("marks Interclubs 26 and Interclubs FACV discontinued and Interclubs 2027 published", () => {
     expect(getApp("interclubs26-primitiva-xativa")?.status).toBe("discontinued");
     expect(getApp("interclubs26-primitiva-xativa")?.playUrl).toBeUndefined();
+    expect(getApp("interclubs-facv")?.status).toBe("discontinued");
+    expect(getApp("interclubs-facv")?.playUrl).toBeUndefined();
     expect(getApp("interclubs-xativa-2027")?.status).toBe("published");
     expect(getApp("interclubs-xativa-2027")?.group).toBe("Utilidades");
     expect(getApp("interclubs-xativa-2027")?.webUrl).toBe("https://interclubs-xativa-2027.vercel.app");

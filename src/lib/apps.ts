@@ -84,14 +84,14 @@ export const APPS: AppInfo[] = [
     description: "Juego de gestión en el que diriges un club de ajedrez durante la temporada Interclubs: plantilla, alineaciones y resultados.",
     features: ["Gestión de plantilla y alineaciones", "Temporada completa de Interclubs", "Progresión del club", "Estética ilustrada"],
   }),
-  pub({
-    slug: "interclubs-facv", name: "Interclubs FACV", category: "Utilidades", group: "Utilidades", icon: iFacv,
+  {
+    slug: "interclubs-facv", name: "Interclubs FACV", category: "Utilidades", group: "Utilidades", status: "discontinued", icon: iFacv,
     tagline: "Resultados, clubes y sedes de la federación en tu bolsillo.",
     description: "App oficial para consultar resultados de las jornadas Interclubs, información de clubes participantes y sedes de la federación.",
     features: ["Resultados por jornada y categoría", "Directorio de clubes", "Sedes con acceso al mapa", "Interfaz rápida y ligera"],
+    requirements: REQ,
     screenshots: [interclubs],
-    playUrl: "https://play.google.com/store/apps/details?id=io.kodular.adrianmpts.InterclubsFacv",
-  }),
+  },
   pub({
     slug: "rook-rush", name: "Rook Rush", category: "Arcade", group: "Juegos", icon: iRook,
     tagline: "Arcade de velocidad protagonizado por la torre.",
