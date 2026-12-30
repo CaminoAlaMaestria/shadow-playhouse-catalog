@@ -20,6 +20,7 @@ function Index() {
   const [filter, setFilter] = useState<Filter>("Utilidades");
   const published = APPS.filter((a) => a.status === "published" && (filter === "Todas" || a.group === filter));
   const soon = APPS.filter((a) => a.status === "soon");
+  const discontinued = APPS.filter((a) => a.status === "discontinued");
   return (
     <PageShell>
       <section className="relative overflow-hidden">
@@ -87,6 +88,22 @@ function Index() {
               ) : (
                 <Phone src={app.screenshots[0]!} alt={app.name} className="mx-auto w-40 transition group-hover:-translate-y-1" />
               )}
+              <span className="mt-6 block text-xs uppercase tracking-widest text-accent">{app.category}</span>
+              <h3 className="mt-1 font-display text-xl font-bold">{app.name}</h3>
+              <p className="mt-2 text-sm text-muted-foreground">{app.tagline}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section id="descatalogadas" className="mx-auto max-w-6xl scroll-mt-20 px-5 pb-24">
+        <h2 className="font-display text-3xl font-bold md:text-4xl">Descatalogadas</h2>
+        <p className="mt-2 text-muted-foreground">Apps retiradas del catálogo activo.</p>
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {discontinued.map((app) => (
+            <Link key={app.slug} to="/apps/$slug" params={{ slug: app.slug }} className="group relative overflow-hidden rounded-3xl border border-border bg-card p-6 opacity-75 transition hover:border-accent hover:opacity-100">
+              <span className="absolute right-4 top-4 z-10 rounded-full bg-muted px-3 py-1 text-xs font-semibold text-muted-foreground">Descatalogada</span>
+              <img src={app.icon ?? ""} alt={app.name} loading="lazy" className="h-16 w-16 rounded-2xl grayscale" />
               <span className="mt-6 block text-xs uppercase tracking-widest text-accent">{app.category}</span>
               <h3 className="mt-1 font-display text-xl font-bold">{app.name}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{app.tagline}</p>

@@ -47,7 +47,7 @@ export type AppInfo = {
   /** Google Play category label */
   category: string;
   group: Exclude<Filter, "Todas">;
-  status: "published" | "soon";
+  status: "published" | "soon" | "discontinued";
   description: string;
   features: string[];
   requirements: string[];
@@ -116,12 +116,14 @@ export const APPS: AppInfo[] = [
     description: "Arcade minimalista en el que guías al peón por el tablero hasta coronar evitando las piezas rivales.",
     features: ["Controles sencillos", "Objetivo: coronar", "Puntuaciones", "Diseño minimalista"],
   }),
-  pub({
-    slug: "interclubs26-primitiva-xativa", name: "Interclubs26 Primitiva-Xàtiva", category: "Utilidades", group: "Utilidades", icon: iPrimitiva,
+  {
+    slug: "interclubs26-primitiva-xativa", name: "Interclubs26 Primitiva-Xàtiva", category: "Utilidades", group: "Utilidades", status: "discontinued", icon: iPrimitiva,
     tagline: "La temporada 2026 del Club Ajedrez La Primitiva Xàtiva.",
     description: "Consulta equipos, calendario y resultados del Club de Ajedrez La Primitiva de Xàtiva en el Interclubs 2026.",
     features: ["Equipos y jugadores", "Calendario de encuentros", "Resultados", "Noticias del club"],
-  }),
+    requirements: REQ,
+    screenshots: [],
+  },
   pub({
     slug: "ajedrez-xativa", name: "Ajedrez Xàtiva", category: "Utilidades", group: "Utilidades", icon: iXativa,
     tagline: "Toda la actividad ajedrecística de Xàtiva.",
@@ -222,7 +224,8 @@ export const APPS: AppInfo[] = [
     screenshots: [dvdShot1, dvdShot2, dvdShot3, dvdShot4, dvdShot5],
   },
   {
-    slug: "interclubs-xativa-2027", name: "Interclubs Xàtiva 2027", category: "Utilidades", group: "Utilidades", status: "soon",
+    slug: "interclubs-xativa-2027", name: "Interclubs Xàtiva 2027", category: "Utilidades", group: "Utilidades", status: "published",
+    playUrl: search("Interclubs Xàtiva 2027"),
     tagline: "Orden de fuerza, sedes, ranking y rivales del Interclubs de ajedrez 2027.",
     description: "Esta app reúne la información del Interclubs de ajedrez 2027 para jugadores, delegados y familias, sin necesidad de registrarse. Consulta el orden de fuerza y el reglamento, las sedes de juego, el ranking y los resultados, conoce a tus rivales con Chess Stalker y revisa los grupos y categorías con ascensos y descensos.",
     features: ["Orden de fuerza, ELO y reglamento", "Sedes de juego, calendario y fechas clave", "Ranking y resultados, con accesos a FACV y FIDE", "Rivales y Chess Stalker: orden de fuerzas, ELO y partidas", "Grupos y categorías con ascensos y descensos", "Diario con las últimas noticias", "Sin registro, con política de privacidad clara"],

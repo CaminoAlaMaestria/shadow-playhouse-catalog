@@ -41,13 +41,21 @@ function AppDetail() {
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs uppercase tracking-widest text-accent">{app.category}</span>
                 {app.status === "soon" && <span className="rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">Próximamente</span>}
+                {app.status === "discontinued" && <span className="rounded-full bg-muted px-3 py-1 text-xs font-semibold text-muted-foreground">Descatalogada</span>}
               </div>
               <div className="flex items-center gap-4">{app.icon && <img src={app.icon} alt="" className="h-16 w-16 rounded-2xl" />}<h1 className="font-display text-4xl font-bold md:text-5xl">{app.name}</h1></div>
               <p className="text-lg text-muted-foreground">{app.tagline}</p>
               <p className="max-w-2xl text-muted-foreground">{app.description}</p>
-              {app.playUrl ? <PlayButton href={app.playUrl} /> : (
-                <p className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-3 text-sm text-muted-foreground"><Lock className="h-4 w-4 text-accent" />En desarrollo — disponible próximamente en Google Play.</p>
-              )}
+              <div className="flex flex-wrap items-center gap-3">
+                {app.status === "discontinued" ? (
+                  <p className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-3 text-sm text-muted-foreground"><Lock className="h-4 w-4 text-accent" />App descatalogada.</p>
+                ) : app.playUrl ? <PlayButton href={app.playUrl} /> : (
+                  <p className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-3 text-sm text-muted-foreground"><Lock className="h-4 w-4 text-accent" />En desarrollo — disponible próximamente en Google Play.</p>
+                )}
+                {app.webUrl && app.status === "published" && (
+                  <a href={app.webUrl} target="_blank" rel="noreferrer" className="inline-flex items-center rounded-xl border border-border px-4 py-3 text-sm font-semibold hover:border-accent">Abrir app web</a>
+                )}
+              </div>
             </div>
             {app.cover ? <img src={app.cover} alt={app.name} className="w-full rounded-3xl border border-border object-cover shadow-glow" /> : app.screenshots[0] ? <Phone src={app.screenshots[0]} alt={app.name} className="mx-auto w-56" /> : <IconPhone icon={app.icon!} name={app.name} className="mx-auto w-56" />}
           </div>
