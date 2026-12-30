@@ -31,27 +31,29 @@ function isYouTube(url: string) {
 
 /** Vídeo guardado como texto base64 (.b64.txt): se descarga al abrir la ficha
  *  y se reproduce como WebM. El resto de URLs van directas al reproductor. */
-function VideoPlayer({ src, title, poster }: { src: string; title: string; poster?: string | undefined }) {
-  const encoded = src.endsWith(".b64.txt");
-  const [url, setUrl] = useState<string | null>(encoded ? null : src);
+function VideoPlayer({ src, title, poster }: { src: string | string[]; title: string; poster?: string | undefined }) {
+  const parts = Array.isArray(src) ? src : [src];
+  const encoded = parts[0]?.endsWith(".b64.txt") ?? false;
+  const [url, setUrl] = useState<string | null>(encoded ? null : parts[0] ?? "");
   useEffect(() => {
     if (!encoded) return;
     let objectUrl: string | null = null;
     let cancelled = false;
-    fetch(src)
-      .then((r) => r.text())
-      .then((b64) => {
+    Promise.all(parts.map((part) => fetch(part).then((r) => r.text())))
+      .then((chunks) => {
         if (cancelled) return;
-        const bin = atob(b64.replace(/\s/g, ""));
+        const bin = atob(chunks.join("").replace(/\s/g, ""));
         const bytes = new Uint8Array(bin.length);
         for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-        objectUrl = URL.createObjectURL(new Blob([bytes], { type: src.includes(".webm.") ? "video/webm" : "video/mp4" }));
+        objectUrl = URL.createObjectURL(new Blob([bytes], { type: parts[0]?.includes(".webm.") ? "video/webm" : "video/mp4" }));
         setUrl(objectUrl);
       })
       .catch(() => { if (!cancelled) setUrl(""); });
     return () => { cancelled = true; if (objectUrl) URL.revokeObjectURL(objectUrl); };
-  }, [src, encoded]);
-  if (isYouTube(src)) return <iframe src={src} title={title} className="h-full w-full" allowFullScreen />;
+    // parts comes from static app data; join key avoids refetching on rerender.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [parts.join("|"), encoded]);
+  if (!Array.isArray(src) && isYouTube(src)) return <iframe src={src} title={title} className="h-full w-full" allowFullScreen />;
   if (!url) return <div className="grid h-full place-items-center text-sm text-muted-foreground">{url === "" ? "Vídeo no disponible" : "Cargando vídeo…"}</div>;
   return <video src={url} controls playsInline preload="metadata" {...(poster ? { poster } : {})} className="h-full w-full bg-black object-contain" />;
 }
@@ -118,6 +120,15 @@ function AppDetail() {
             <p className="mt-2 text-sm text-muted-foreground">Recorrido completo explicando cómo funciona todo.</p>
             <div className="mt-6 aspect-video overflow-hidden rounded-3xl border border-border bg-card">
               <VideoPlayer src={app.walkthrough} title={`Paseo por ${app.name}`} poster={app.cover} />
+            </div>
+          </div>
+        )}
+
+        {app.explainer && (
+          <div>
+            <h2 className="font-display text-2xl font-bold">Vídeo explicando la app</h2>
+            <div className="mt-6 aspect-video overflow-hidden rounded-3xl border border-border bg-card">
+              <VideoPlayer src={app.explainer} title={`Vídeo explicando ${app.name}`} poster={app.cover} />
             </div>
           </div>
         )}

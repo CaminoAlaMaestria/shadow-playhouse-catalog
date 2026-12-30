@@ -68,6 +68,8 @@ export type AppInfo = {
   video?: string;
   /** Optional longer walkthrough video, same formats as video. */
   walkthrough?: string;
+  /** Optional explainer video; base64 parts in order when split for upload. */
+  explainer?: string[];
 };
 
 const search = (q: string) =>
@@ -239,6 +241,10 @@ export const APPS: AppInfo[] = [
     slug: "interclubs-xativa-2027", name: "Interclubs Xàtiva 2027", category: "Utilidades", group: "Utilidades", status: "published",
     video: "/videos/interclubs-27-trailer.mp4.b64.txt",
     walkthrough: "/videos/interclubs-27-paseo.mp4.b64.txt",
+    explainer: [
+      "/videos/interclubs-27-explicativo.webm.part1.b64.txt",
+      "/videos/interclubs-27-explicativo.webm.part2.b64.txt",
+    ],
     playUrl: search("Interclubs Xàtiva 2027"),
     tagline: "Orden de fuerza, sedes, ranking y rivales del Interclubs de ajedrez 2027.",
     description: "Esta app reúne la información del Interclubs de ajedrez 2027 para jugadores, delegados y familias, sin necesidad de registrarse. Consulta el orden de fuerza y el reglamento, las sedes de juego, el ranking y los resultados, conoce a tus rivales con Chess Stalker y revisa los grupos y categorías con ascensos y descensos.",
